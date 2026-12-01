@@ -223,11 +223,19 @@ def test_local_loading_disables_downloads_and_remote_code(tmp_path, monkeypatch)
         "sentence_transformers",
         SimpleNamespace(SentenceTransformer=Model, CrossEncoder=Model),
     )
+    # The dev environment can exercise the loader without installing the rerank extra.
+    installed_versions = {
+        "sentence-transformers": "3.4.1",
+        "torch": "2.6.0",
+        "transformers": "4.49.0",
+    }
+    monkeypatch.setattr(benchmark, "version", installed_versions.__getitem__)
     embedded, reranker, identity = benchmark.local_models(str(tmp_path), str(tmp_path))
     assert embedded.available and reranker.backend == "cross-encoder"
     assert len(calls) == 2
     assert all(c["local_files_only"] is True and c["trust_remote_code"] is False for c in calls)
     assert calls[1]["max_length"] == identity["reranker_max_length"] == 512
+    assert identity["packages"] == installed_versions
 
 
 def test_failed_cli_produces_no_report(tmp_path, monkeypatch):
