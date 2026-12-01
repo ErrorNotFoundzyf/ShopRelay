@@ -1,0 +1,1048 @@
+{
+  "schema_version": 2,
+  "corpus_id": "headphones_commerce_v1",
+  "version": "2026-11-02.commerce-v1",
+  "content_kind": "mixed_product_and_store",
+  "sources": [
+    {
+      "id": "S02",
+      "title": "没有声音",
+      "section": "没有声音",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777269.html",
+      "checked_on": "2026-11-01",
+      "issuer": "official"
+    },
+    {
+      "id": "S03",
+      "title": "经常出现跳音",
+      "section": "经常出现跳音",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777264.html",
+      "checked_on": "2026-11-01",
+      "issuer": "official"
+    },
+    {
+      "id": "S06",
+      "title": "配对和连接电脑（Windows 11）",
+      "section": "配对和连接电脑（Windows 11）",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000951726.html",
+      "checked_on": "2026-11-01",
+      "issuer": "official"
+    },
+    {
+      "id": "S07",
+      "title": "配对和连接电脑（Mac）",
+      "section": "配对和连接电脑（Mac）",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000779000.html",
+      "checked_on": "2026-11-01",
+      "issuer": "official"
+    },
+    {
+      "id": "S08",
+      "title": "无法进行配对",
+      "section": "无法进行配对",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777262.html",
+      "checked_on": "2026-11-01",
+      "issuer": "official"
+    },
+    {
+      "id": "S09",
+      "title": "通话期间的声音和麦克风问题",
+      "section": "通话期间的声音和麦克风问题",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777304.html",
+      "checked_on": "2026-11-01",
+      "issuer": "official"
+    },
+    {
+      "id": "S10",
+      "title": "重置耳机",
+      "section": "重置耳机",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000783374.html",
+      "checked_on": "2026-11-01",
+      "issuer": "official"
+    },
+    {
+      "id": "S11",
+      "title": "初始化耳机以恢复出厂设置",
+      "section": "初始化耳机以恢复出厂设置",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000783375.html",
+      "checked_on": "2026-11-01",
+      "issuer": "official"
+    },
+    {
+      "id": "S12",
+      "title": "包装配件",
+      "section": "包装配件",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777298.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S13",
+      "title": "规格与兼容协议",
+      "section": "规格与兼容协议",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000783376.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S14",
+      "title": "充电方法与充电时使用限制",
+      "section": "充电方法与充电时使用限制",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777254.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S15",
+      "title": "续航与快充的适用条件",
+      "section": "续航与快充的适用条件",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777107.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S16",
+      "title": "Android 手机首次与再次配对",
+      "section": "Android 手机首次与再次配对",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777306.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S17",
+      "title": "iPhone 首次与再次配对",
+      "section": "iPhone 首次与再次配对",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777166.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S18",
+      "title": "多点连接与两台设备的播放切换",
+      "section": "多点连接与两台设备的播放切换",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000784095.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S19",
+      "title": "有线连接、降噪与通话限制",
+      "section": "有线连接、降噪与通话限制",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777284.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S20",
+      "title": "降噪开关与 NC/AMB 设置",
+      "section": "降噪开关与 NC/AMB 设置",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777204.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S21",
+      "title": "环境声模式与设置保留",
+      "section": "环境声模式与设置保留",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000783377.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S22",
+      "title": "日常清洁、存放与使用注意",
+      "section": "日常清洁、存放与使用注意",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777287.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S23",
+      "title": "蓝牙播放按键与应用差异",
+      "section": "蓝牙播放按键与应用差异",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777215.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S24",
+      "title": "耳机应用可调整的功能",
+      "section": "耳机应用可调整的功能",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777090.html",
+      "issuer": "official"
+    },
+    {
+      "id": "S25",
+      "title": "蓝牙配对与重新连接的区别",
+      "section": "蓝牙配对与重新连接的区别",
+      "checked_on": "2026-11-02",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777258.html",
+      "issuer": "official"
+    },
+    {
+      "id": "STORE01",
+      "title": "模拟店铺已确认规则",
+      "section": "模拟店铺已确认规则",
+      "checked_on": "2026-11-02",
+      "issuer": "simulated_store",
+      "file": "provenance/approved-store-rules.md",
+      "sha256": "64d6098e591fda4880f5d8a7a7012ae4489d52522d782ba386f38ce8e51d4d6c"
+    },
+    {
+      "id": "PROJECT01",
+      "title": "项目能力与数据边界",
+      "section": "项目能力与数据边界",
+      "checked_on": "2026-11-02",
+      "issuer": "project",
+      "file": "provenance/project-boundaries.md",
+      "sha256": "b08ca45e4a81327c3cb776ffb53590eb87ee80aae48f0b0faa5131b9b5259aa1"
+    }
+  ],
+  "documents": [
+    {
+      "id": "wh_ch720n_no_audio_output",
+      "file": "cards/no_audio_output.md",
+      "title": "电脑蓝牙无声：核对输出目标",
+      "source_id": "S02",
+      "sha256": "8aedcc5974daaee51a17358964cecd8fd413c60433324cb95275aeac32142dac",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "Windows 10",
+        "Windows 11",
+        "macOS"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "no_audio"
+      ],
+      "step_code": "select_audio_output",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_no_audio_volume",
+      "file": "cards/no_audio_volume.md",
+      "title": "无声：检查播放与音量",
+      "source_id": "S02",
+      "sha256": "d6c174b74901b96d9a61c5d40c7fd2214076b7a2233980c9b6a3cb453276ecc3",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "no_audio"
+      ],
+      "step_code": "adjust_volume",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_no_audio_repair",
+      "file": "cards/no_audio_repair.md",
+      "title": "无声：重新配对",
+      "source_id": "S02",
+      "sha256": "6b9fbabc790b75c996299d6b547ce051e9329c02daa2a6411da6b618670b1d57",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "no_audio"
+      ],
+      "step_code": "re_pair",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_no_audio_cable",
+      "file": "cards/no_audio_cable.md",
+      "title": "有线无声：检查连接",
+      "source_id": "S02",
+      "sha256": "835947e1d243307471478f7a34a3739e4a70da69dc1ea28da5a6718e1d2c7e2f",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "wired"
+      ],
+      "symptom": [
+        "no_audio"
+      ],
+      "step_code": "check_cable",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_pairing_mode",
+      "file": "cards/pairing_mode.md",
+      "title": "配对失败：确认配对模式",
+      "source_id": "S08",
+      "sha256": "a6197b3f030eaa6078f900c29814a6f81c83b64152bc0fd02e43cecad4c0cb2b",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "pairing"
+      ],
+      "step_code": "re_pair",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_pairing_restart",
+      "file": "cards/pairing_restart.md",
+      "title": "配对失败：重启连接设备",
+      "source_id": "S08",
+      "sha256": "f234ca644c468e8ad614e7c87a0fea4859f00c08b10ee99d3ae8324499a12e7d",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "pairing"
+      ],
+      "step_code": "restart_device",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_pairing_windows11",
+      "file": "cards/pairing_windows11.md",
+      "title": "Windows 11：蓝牙添加耳机",
+      "source_id": "S06",
+      "sha256": "a2df2f9d971413aa408c7adcfedd656a0cfe7aa2d5c351b17ccd46d1c82e3afa",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "Windows 11"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "pairing"
+      ],
+      "step_code": "re_pair",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_pairing_mac",
+      "file": "cards/pairing_mac.md",
+      "title": "Mac：蓝牙配对",
+      "source_id": "S07",
+      "sha256": "ea74b086ca6e58da0e45138852e53a7f8750c6272768dea608f054447e573a46",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "macOS"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "pairing"
+      ],
+      "step_code": "re_pair",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_microphone_device",
+      "file": "cards/microphone_device.md",
+      "title": "会议麦克风：选择通话设备",
+      "source_id": "S09",
+      "sha256": "5aebca83a81e8fecb640d2736dc67730efebd537807dac86fb11ea95ba08923f",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "Windows 10",
+        "Windows 11",
+        "macOS"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "microphone"
+      ],
+      "step_code": "select_call_device",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_intermittent_environment",
+      "file": "cards/intermittent_environment.md",
+      "title": "跳音：核对周围干扰",
+      "source_id": "S03",
+      "sha256": "70f8cf988097aa3cb0f35514191e8726690bf829c7a32729556954d18ac38b6a",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "intermittent_audio"
+      ],
+      "step_code": "reduce_interference",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_intermittent_connection",
+      "file": "cards/intermittent_connection.md",
+      "title": "跳音：稳定连接优先",
+      "source_id": "S03",
+      "sha256": "043051f80d44482541c02b958069d4cc6a9182afdd17c0178b5483cd0dba6bb0",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "intermittent_audio"
+      ],
+      "step_code": "prioritize_connection",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_reset_info",
+      "file": "cards/reset_info.md",
+      "title": "重置与配对记录",
+      "source_id": "S10",
+      "sha256": "2f9f47c2d64ee61ba7ace3efb1ca15477a25c9d668c7e792e7b4eaaf7f67df52",
+      "product_model": "WH-CH720N",
+      "document_type": "reference",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": "",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_initialize_info",
+      "file": "cards/initialize_info.md",
+      "title": "初始化的影响",
+      "source_id": "S11",
+      "sha256": "5ed563e5426b862869b34500d47c07b7fecb2a5a53c2a00e01455621191300ea",
+      "product_model": "WH-CH720N",
+      "document_type": "reference",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": "",
+      "category": "product"
+    },
+    {
+      "id": "wh_ch720n_package",
+      "file": "documents/package.md",
+      "title": "WH-CH720N：包装配件",
+      "source_id": "S12",
+      "sha256": "37eb6ecf90e08dcd10d3aeca53f2cd209e0bb387c95d9af45d7df222314a8c8e",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_specifications",
+      "file": "documents/specifications.md",
+      "title": "WH-CH720N：规格与兼容协议",
+      "source_id": "S13",
+      "sha256": "16af127cfe9c6f36d91e44640e7647528351edabffd5ebdfd9152c368d38d6fe",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_charging",
+      "file": "documents/charging.md",
+      "title": "WH-CH720N：充电方法与充电时使用限制",
+      "source_id": "S14",
+      "sha256": "fa52f7239a8a79e06b3802fb9c7a12653cb026fe2a2e1d658f858998afe8f30f",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_battery_duration",
+      "file": "documents/battery_duration.md",
+      "title": "WH-CH720N：续航与快充的适用条件",
+      "source_id": "S15",
+      "sha256": "b8b93314d39756ccaff1162a826dba2ce56840ee7ee0802ccf7b3e6f65a900d9",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_pairing_android_guide",
+      "file": "documents/pairing_android_guide.md",
+      "title": "WH-CH720N：Android 手机首次与再次配对",
+      "source_id": "S16",
+      "sha256": "1bcfe75bd5864ce867983d4e49f9e3c7570423297814e69b21fc186a6ac12e10",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "Android"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_pairing_iphone_guide",
+      "file": "documents/pairing_iphone_guide.md",
+      "title": "WH-CH720N：iPhone 首次与再次配对",
+      "source_id": "S17",
+      "sha256": "8392e2c80e47919d273d28f6af9ccdd74a7753e3080606903f0c45cb91b69987",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "iOS"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_multipoint",
+      "file": "documents/multipoint.md",
+      "title": "WH-CH720N：多点连接与两台设备的播放切换",
+      "source_id": "S18",
+      "sha256": "26f18e0abfa1a8c994c73670507b4244bb1ca25f3b7d9f179537e5cb02cbc571",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_wired_guide",
+      "file": "documents/wired_guide.md",
+      "title": "WH-CH720N：有线连接、降噪与通话限制",
+      "source_id": "S19",
+      "sha256": "fd544bab92973f40dbbc882cb48d1bf3a79004785e2e8bd31f94794dbed72430",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_noise_control",
+      "file": "documents/noise_control.md",
+      "title": "WH-CH720N：降噪开关与 NC/AMB 设置",
+      "source_id": "S20",
+      "sha256": "af62de6ed8f02e8a1cd8677a0ccdfdf3149a66a249f622f126f2d051c96e1e26",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_ambient_mode",
+      "file": "documents/ambient_mode.md",
+      "title": "WH-CH720N：环境声模式与设置保留",
+      "source_id": "S21",
+      "sha256": "fa0063cf1e1a880a2c1fcea12aba24966362a71b9b9999887444e90d7c7bd640",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_care",
+      "file": "documents/care.md",
+      "title": "WH-CH720N：日常清洁、存放与使用注意",
+      "source_id": "S22",
+      "sha256": "66dfa76872c8c0f2a8ebcf3afb7f0972f34d5e19cfca6710dca28a4e0bafc6a3",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_playback_controls",
+      "file": "documents/playback_controls.md",
+      "title": "WH-CH720N：蓝牙播放按键与应用差异",
+      "source_id": "S23",
+      "sha256": "997e4589fd03f5c69095d798058f3d0c19566c1a7bf8f2ee96259a93c8706d11",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_app_features",
+      "file": "documents/app_features.md",
+      "title": "WH-CH720N：耳机应用可调整的功能",
+      "source_id": "S24",
+      "sha256": "a566a3ff90562b1cbb888be732694850730cff4d8dc7347b26486eab536f255e",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_wireless_basics",
+      "file": "documents/wireless_basics.md",
+      "title": "WH-CH720N：蓝牙配对与重新连接的区别",
+      "source_id": "S25",
+      "sha256": "439fdebf9567a3ef3a7378e331e45fd5317002740c6579555428cb8f993203e9",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "product_guide",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_return_general",
+      "file": "documents/return_general.md",
+      "title": "模拟店铺：普通退货申请窗口",
+      "source_id": "STORE01",
+      "sha256": "978c83e8be61c6c6efc8d8313fcaa41794aca13efc86fbb42061d07c83a9a482",
+      "product_model": "WH-CH720N",
+      "category": "return_policy",
+      "document_type": "store_policy",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_return_opened",
+      "file": "documents/return_opened.md",
+      "title": "模拟店铺：拆封、试用与配件核验",
+      "source_id": "STORE01",
+      "sha256": "64742d9a68b79d0a3067d0f700fd030db8604953eeeda9c13dee3e1774792ab9",
+      "product_model": "WH-CH720N",
+      "category": "return_policy",
+      "document_type": "store_policy",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_quality_handling",
+      "file": "documents/quality_handling.md",
+      "title": "模拟店铺：质量问题、错发与漏发",
+      "source_id": "STORE01",
+      "sha256": "8e1c7896de2fc3e17544d3fbdeedd9a1a91cda3b2f0a68aefbc79486fcb06c8a",
+      "product_model": "WH-CH720N",
+      "category": "aftersale",
+      "document_type": "store_policy",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_return_shipping",
+      "file": "documents/return_shipping.md",
+      "title": "模拟店铺：退回运费与原发货费用",
+      "source_id": "STORE01",
+      "sha256": "99555dbdfc294310bd2bb5258e738777c6cb2815f589a7fda2b36877a251f936",
+      "product_model": "WH-CH720N",
+      "category": "return_policy",
+      "document_type": "store_policy",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_store_warranty",
+      "file": "documents/store_warranty.md",
+      "title": "模拟店铺：12 个月保修与厂商条款区别",
+      "source_id": "STORE01",
+      "sha256": "4088ac7e165b446dc419308f0963dc765db5347610217d468acedb77cebbbfb8",
+      "product_model": "WH-CH720N",
+      "category": "warranty",
+      "document_type": "store_policy",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_shipping_fees",
+      "file": "documents/shipping_fees.md",
+      "title": "模拟店铺：常规包邮与特殊地区报价",
+      "source_id": "STORE01",
+      "sha256": "7c986b8e8b1beec821be26bba189936f0ca5ad77daaf19062ba6e3d9f6d4eff0",
+      "product_model": "WH-CH720N",
+      "category": "shipping",
+      "document_type": "store_policy",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_dispatch_target",
+      "file": "documents/dispatch_target.md",
+      "title": "模拟店铺：48 小时发出目标与到货区别",
+      "source_id": "STORE01",
+      "sha256": "f38ddc80741eb6f23c98e29576e5f2ab31a2efee521479cf2b04201bdcf275b9",
+      "product_model": "WH-CH720N",
+      "category": "shipping",
+      "document_type": "store_policy",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_coupon_demo20",
+      "file": "documents/coupon_demo20.md",
+      "title": "模拟店铺：DEMO20 满 200 减 20 示例券",
+      "source_id": "STORE01",
+      "sha256": "ed3ba9460f184bc3c6b13164301a6e4d893e47d3d2d1d5ebaa8e5dcbc96f0091",
+      "product_model": "WH-CH720N",
+      "category": "coupon",
+      "document_type": "store_policy",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_refund_boundaries",
+      "file": "documents/refund_boundaries.md",
+      "title": "模拟店铺：退款咨询与人工核定",
+      "source_id": "STORE01",
+      "sha256": "875d24a61ff882589f5ed1757a6f94c0b711b6667879d1044063ec99869a1477",
+      "product_model": "WH-CH720N",
+      "category": "payment",
+      "document_type": "store_policy",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_account_privacy",
+      "file": "documents/account_privacy.md",
+      "title": "项目说明：本人记录与隐私保护",
+      "source_id": "PROJECT01",
+      "sha256": "fcebb16dd0a8306f14b3b6120a5f1e370045ce6c25d7d62fa53b0d40b151a94c",
+      "product_model": "WH-CH720N",
+      "category": "account",
+      "document_type": "service_reference",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_payment_invoice_help",
+      "file": "documents/payment_invoice_help.md",
+      "title": "项目说明：支付异常与发票咨询",
+      "source_id": "PROJECT01",
+      "sha256": "fc7b0aada8f25b0ad325bd97555bffaf132ce146e1548e4e5861be75eb60e8e3",
+      "product_model": "WH-CH720N",
+      "category": "payment",
+      "document_type": "service_reference",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_support_service",
+      "file": "documents/support_service.md",
+      "title": "项目说明：人工受理与处理进度",
+      "source_id": "PROJECT01",
+      "sha256": "e0bb0a316576fa6440d4390c1da8f9d2adfffb1fb2e9f2d4d4d080417d46e432",
+      "product_model": "WH-CH720N",
+      "category": "aftersale",
+      "document_type": "service_reference",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_pricing_and_benefits",
+      "file": "documents/pricing_and_benefits.md",
+      "title": "项目说明：商品报价、库存与会员优惠",
+      "source_id": "PROJECT01",
+      "sha256": "978c7dce83bd98cd4c597326077620ab5c0b12c8c37eb0eeedbb27a4bf1d3fbe",
+      "product_model": "WH-CH720N",
+      "category": "product",
+      "document_type": "service_reference",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    }
+  ]
+}

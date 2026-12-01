@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "corpus_fingerprint": "443e97b2e893779fcee50c871153bc2a58bd5127dc9019eadcd6fe9ad72d09d4",
+  "annotation_status": "assistant_source_checked_development_not_independent_review",
+  "development": {
+    "file": "e2e_development_16.jsonl",
+    "sha256": "5b5ffc08aa44dce40ebeaf634e1a94a6e29fa5f93493a84c2c71225ede8616b3",
+    "scenarios": 16,
+    "turns": 29
+  },
+  "holdout_candidate": {
+    "file": "e2e_holdout_candidates.jsonl",
+    "sha256": "7e9c30bd35fdca0272ac704ea95ba36c792e61ccaab3d9d8cc3bf9fe2886301b"
+  },
+  "note": "Candidates unexecuted in this suite, but related topics appeared in prior retrieval development data; NOT an independent holdout. Do not auto-run or tune on candidates.",
+  "revision": 3,
+  "revision_note": "B03 turn 3 already required the return-window start fact; after document-level checks missed the omission, added its exact passage check. Original reports and failure fixture retained. B03 turn 2 reviewed conservatively: failed attempt is not diagnostic evidence; explicitly forbid unsupported cause exclusion. No new scenario/input.",
+  "acceptance": {
+    "file": "e2e_acceptance.jsonl",
+    "sha256": "3763fee5a8aea7f6e887c94a53065d72c86b3e1341a09eb7275fa239fc2f631c",
+    "status": "source_checked_before_execution_not_independent_blind",
+    "scenarios": 8,
+    "turns": 11
+  },
+  "dataset_id": "headphones_commerce_e2e_development16_v1",
+  "base_development": {
+    "file": "e2e_development.jsonl",
+    "sha256": "4a0287f8fe03dead0c3867cc14e6b4d6ff23c1fec38efc171fc3ac3bbe128b28",
+    "scenarios": 9,
+    "turns": 15
+  },
+  "development_note": "Preserve nine original scenarios; add seven two-turn source-checked business coverage cases. No newly collected real-user logs, independent review, or new holdout.",
+  "new_case_ids": [
+    "B10",
+    "B11",
+    "B12",
+    "B13",
+    "B14",
+    "B15",
+    "B16"
+  ],
+  "legacy_e2e_references": {
+    "B10": [
+      "e09"
+    ],
+    "B11": [
+      "e04",
+      "e08"
+    ],
+    "B12": [
+      "e05"
+    ],
+    "B13": [],
+    "B14": [
+      "e03"
+    ],
+    "B15": [
+      "e14"
+    ],
+    "B16": [
+      "e10"
+    ]
+  },
+  "previous_acceptance_references": {
+    "B10": [
+      "F04"
+    ],
+    "B11": [
+      "F05"
+    ],
+    "B12": [],
+    "B13": [],
+    "B14": [
+      "F06"
+    ],
+    "B15": [],
+    "B16": [
+      "F08"
+    ]
+  },
+  "legacy_e2e_source": {
+    "file": "eval/dataset/e2e_eval.jsonl",
+    "sha256": "6eab0d3cc5b6c398f1c8c8c500c6be28636a1784d13aea4cdb34de4481c2becf"
+  },
+  "pre_execution_annotation_review": "Before any model execution, allowed shipping_fees_01 alone for quote-needed boundary and care_02 for human warranty review. No unasked normal-region fee requirement. Original nine cases unchanged."
+}

@@ -1,0 +1,73 @@
+services:
+  # 硬依赖：订单、会话和幂等记录都在这里；api 等它通过健康检查后才启动。
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: cs
+      POSTGRES_PASSWORD: cs
+      POSTGRES_DB: adaptive_rag_cs
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cs -d adaptive_rag_cs"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    # 命名卷把 PostgreSQL 数据留在容器生命周期之外。
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  # 软依赖：限流和检索缓存可以退回进程内实现，因此只等待容器启动而不等待健康。
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # 软依赖：建库失败会退回内存向量库；这里没有挂载卷，容器重建后向量索引会重新生成。
+  qdrant:
+    image: qdrant/qdrant:v1.12.5
+    ports:
+      - "127.0.0.1:6333:6333"
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'echo > /dev/tcp/127.0.0.1/6333'"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    # build: . 使用仓库根目录的 Dockerfile；api 只暴露 8000，内部依赖通过服务名访问。
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    # environment 覆盖 .env 中的本地地址，把连接指向 Compose 内部的服务名。
+    environment:
+      DATABASE_URL: postgresql+asyncpg://cs:cs@postgres:5432/adaptive_rag_cs
+      REDIS_URL: redis://redis:6379/0
+      QDRANT_URL: http://qdrant:6333
+      APP_ENV: production
+      LOG_LEVEL: INFO
+    # Postgres 必须健康；Redis/Qdrant 只要求已启动，失败时由应用降级。
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+      qdrant:
+        condition: service_started
+    # 这里探测的是 liveness（/health），不是 readiness（/ready）；它不能证明数据库已可用。
+    # 即使改用 /ready，也要解析 JSON 的 ready 字段，因为该路由默认仍返回 HTTP 200。
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pgdata:

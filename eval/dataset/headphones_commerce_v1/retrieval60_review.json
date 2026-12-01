@@ -1,0 +1,25 @@
+{
+  "dataset_file": "retrieval_development_60.jsonl",
+  "dataset_sha256": "2b563701c27d2393fc27852ac20f555d8bcf8e39df3eab17fc143581cbfb29a3",
+  "review_stage": "assistant_post_run_source_review_not_independent",
+  "original_annotations_and_scores_preserved": true,
+  "resolved_in": {
+    "dataset_file": "retrieval_development_60_v2.jsonl",
+    "registry_file": "retrieval60_v2_manifest.json",
+    "dataset_sha256": "5c95c8c9d16795b4601253b765d0b013db4fc57c02cea9b9ec94e4372c76288d",
+    "case_count": 60,
+    "required_fact_count": 91,
+    "change": "仅移除hc60_60:f1及对应预期行为；问题、其余事实和来源均保持原样。未重新计算或覆盖v1成绩。"
+  },
+  "findings": [
+    {
+      "case_id": "hc60_60",
+      "fact_id": "hc60_60:f1",
+      "status": "overstrict_required_fact",
+      "reason": "问题询问官方清单能否证明店铺额外赠品，没有要求枚举线材。package_01已明确不能从官方清单推断额外赠品；package_00的线材枚举不是本题的必要事实。",
+      "sufficient_source_chunk_for_gift_boundary": "wh_ch720n_package_01",
+      "source_quote": "本节是官方包装内容的事实整理,不等于店铺额外赠品承诺。是否赠送收纳包、充电器等,需要独立的店铺活动依据,不能从本清单推断。",
+      "disposition": "下一数据版本移除此项必要事实，保留额外赠品与个人领券两项；修订前不得把本项未命中当作已确认检索缺陷。原始92项基线不事后改分。"
+    }
+  ]
+}

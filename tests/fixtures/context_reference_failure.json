@@ -1,0 +1,36 @@
+{
+  "source_report": "eval/reports/unified_20261104_v1_business29.json",
+  "source_case": "B13:turn1",
+  "origin": "observed_synthetic_development_failure_not_user_data",
+  "state": {
+    "user_query": "电脑休眠后还能照常给它充电吗？插着充电线时还能蓝牙配对并听歌吗？",
+    "summary": "",
+    "messages": [
+      {
+        "role": "user",
+        "content": "WH-CH720N的充电温度范围是多少，USB适配器输出电流至少要多少？",
+        "name": null
+      },
+      {
+        "role": "assistant",
+        "content": "WH-CH720N 的充电温度范围为 5~35°C（工作温度为 0~40°C）。USB 适配器需提供至少 0.5 A 的输出电流。以上为 Sony 官方产品资料说明。",
+        "name": null
+      }
+    ],
+    "memory_backlog": false,
+    "task_context_applies": false
+  },
+  "raw_failed_output": "{\"resolved_query\":\"电脑休眠后还能照常给耳机充电吗？插着充电线时还能蓝牙配对并听歌吗？\",\"needs_clarification\":true,\"clarification_question\":\"请问您指的是哪款耳机型号？\"}",
+  "expected": {
+    "needs_clarification": false,
+    "required_identifiers": [
+      "WH-CH720N"
+    ],
+    "forbidden_identifiers": [],
+    "required_query_anchors": [
+      "休眠",
+      "配对",
+      "听歌"
+    ]
+  }
+}

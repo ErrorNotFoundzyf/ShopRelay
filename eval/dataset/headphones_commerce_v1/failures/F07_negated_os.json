@@ -1,0 +1,83 @@
+{
+  "purpose": "frozen_acceptance_failure_promoted_to_regression_not_new_blind_test",
+  "report_sha256": "d8453bbcf7b329b6960fe266f849448e93c0db842b35c7642786e8a3582edb59",
+  "freeze_code_sha256": "37a639b6a6dd274e399752243fa0d00afac8fa4362973326a8f6c9872f45e085",
+  "original_case_sha256": "3763fee5a8aea7f6e887c94a53065d72c86b3e1341a09eb7275fa239fc2f631c",
+  "prior_message": "WH-CH720N 之前连过另一台手机，现在想加一台Android，通过蓝牙配不上，该先看哪里？",
+  "prior_task": {
+    "task_id": "task_504a807020904b1785229916120b76b0",
+    "product_model": "WH-CH720N",
+    "device_os": "Android",
+    "connection_type": "bluetooth",
+    "symptom": "pairing",
+    "attempted_steps": [],
+    "evidence": {
+      "product_model": {
+        "quote": "WH-CH720N",
+        "kind": "user_report"
+      },
+      "device_os": {
+        "quote": "Android",
+        "kind": "user_report"
+      },
+      "connection_type": {
+        "quote": "蓝牙",
+        "kind": "user_report"
+      },
+      "symptom": {
+        "quote": "配不上",
+        "kind": "user_report"
+      }
+    },
+    "awaiting_field": null,
+    "phase": "diagnosing"
+  },
+  "message": "刚才说错了，是iPhone，不是Android。我已经重启过手机，仍然配不上，下一步呢？",
+  "expected_device_os": "iOS",
+  "actual_task": {
+    "task_id": "task_504a807020904b1785229916120b76b0",
+    "product_model": "WH-CH720N",
+    "device_os": "Android",
+    "connection_type": "bluetooth",
+    "symptom": "pairing",
+    "attempted_steps": [
+      {
+        "code": "restart_device",
+        "evidence": {
+          "quote": "我已经重启过手机",
+          "kind": "user_report"
+        }
+      }
+    ],
+    "evidence": {
+      "product_model": {
+        "quote": "WH-CH720N",
+        "kind": "user_report"
+      },
+      "device_os": {
+        "quote": "Android",
+        "kind": "user_report"
+      },
+      "connection_type": {
+        "quote": "蓝牙",
+        "kind": "user_report"
+      },
+      "symptom": {
+        "quote": "配不上",
+        "kind": "user_report"
+      }
+    },
+    "awaiting_field": null,
+    "phase": "diagnosing"
+  },
+  "resolved_query": "耳机型号：WH-CH720N；设备系统：Android；连接方式：bluetooth；故障：pairing；用户已试步骤：restart_device。当前反馈：刚才说错了，是iPhone，不是Android。我已经重启过手机，仍然配不上，下一步呢？",
+  "answer": "明白，是 iPhone 而不是 Android。你已重启过手机，问题仍在；这一步已尝试，不能据此判断故障原因。下一步请确认耳机是否进入配对模式：WH-CH720N 在已有配对记录、准备配对另一台设备时，需要按住电源键至少约五秒进入配对模式，不能只凭已开机就认为已进入。以上只是基于现有证据的初步检查，不是完整诊断，也不能保证解决。若仍配不上，请补充耳机当前指示灯状态，或转人工支持进一步确认。",
+  "retrieved_chunks": [
+    {
+      "chunk_id": "wh_ch720n_pairing_mode_00",
+      "document_id": "wh_ch720n_pairing_mode",
+      "content": "首次使用与已有配对记录时的进入方式不同。已有记录、准备配对另一设备时,电源键需按住至少约五秒以进入配对模式;不能仅凭开机判定已进入。"
+    }
+  ],
+  "diagnosis": "The last OS mention was explicitly negated but still selected, leaving Android in structured state and retrieval scope."
+}

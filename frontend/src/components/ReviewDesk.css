@@ -1,0 +1,72 @@
+.review-desk { --review-ink: #232c2c; --review-line: #dcded6; --review-paper: #f4f4ed; color: var(--review-ink); background: var(--review-paper); height: 100dvh; overflow: auto; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; }
+.review-desk button, .review-desk input, .review-desk textarea { font: inherit; color: var(--review-ink); }
+.review-desk button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; border: 1px solid var(--review-line); padding: 10px 14px; border-radius: 5px; background: #fffef9; cursor: pointer; font-size: 13px; }
+.review-desk button:hover:not(:disabled) { background: #e8e9df; }
+.review-desk button:disabled { opacity: .45; cursor: not-allowed; }
+.review-desk button:focus-visible, .review-desk a:focus-visible, .review-desk input:focus-visible, .review-desk textarea:focus-visible { outline: 2px solid #93563d; outline-offset: 3px; }
+.review-header { min-height: 68px; padding: 16px 5%; border-bottom: 1px solid var(--review-line); display: flex; align-items: center; justify-content: space-between; gap: 20px; font: 11px ui-monospace, monospace; letter-spacing: .06em; }
+.review-header b { color: #737b75; font-weight: 400; }
+.review-back { display: inline-flex; gap: 8px; align-items: center; color: inherit; text-decoration: none; font: 13px "Microsoft YaHei", sans-serif; }
+.review-private { display: inline-flex; align-items: center; gap: 6px; color: #747c73; }
+.review-masthead { padding: 40px 5% 32px; display: flex; justify-content: space-between; align-items: center; gap: 30px; }
+.review-eyebrow { margin: 0 0 14px; color: #7d5d45; font: 11px ui-monospace, monospace; letter-spacing: .06em; overflow-wrap: anywhere; }
+.review-masthead h1 { margin: 0 0 12px; font: 500 clamp(25px, 3.4vw, 40px)/1.4 "Songti SC", "SimSun", serif; letter-spacing: .03em; }
+.review-masthead p:last-child { margin: 0; color: #697267; font-size: 13px; line-height: 1.8; }
+.review-count { min-width: 110px; padding-left: 25px; border-left: 1px solid var(--review-line); display: grid; gap: 8px; }
+.review-count strong { font: 48px/1 ui-monospace, monospace; font-weight: 400; }
+.review-count span { color: #697267; font-size: 12px; }
+.review-login { width: min(440px, calc(100% - 40px)); margin: 24px auto 70px; padding: 32px; background: #fffef9; border: 1px solid var(--review-line); border-top: 3px solid #435750; }
+.review-login h2 { font: 500 23px "Songti SC", "SimSun", serif; margin: 20px 0 12px; }
+.review-login p { color: #697267; font-size: 13px; line-height: 1.9; margin-bottom: 24px; }
+.review-login label, .review-decision label { display: block; margin-bottom: 9px; font-size: 12px; font-weight: 600; }
+.review-login input, .review-decision textarea { width: 100%; border: 1px solid #bcc3b9; border-radius: 4px; background: #fffef9; padding: 12px; box-sizing: border-box; font-size: 14px; }
+.review-login button { margin-top: 16px; width: 100%; }
+.review-desk .review-primary { background: #314b42; border-color: #314b42; color: #fffef5; }
+.review-desk .review-primary:hover:not(:disabled) { background: #203a31; }
+.review-workspace { margin: 0 5% 50px; display: grid; grid-template-columns: minmax(245px, 310px) minmax(0, 1fr); border: 1px solid var(--review-line); background: #fffef9; min-height: 550px; }
+.review-queue { border-right: 1px solid var(--review-line); background: #efefe6; }
+.review-section-title { display: flex; justify-content: space-between; align-items: center; padding: 15px 18px; border-bottom: 1px solid var(--review-line); }
+.review-section-title h2 { margin: 0; font-size: 14px; font-weight: 600; }
+.review-section-title small { font-weight: 400; color: #697267; margin-left: 6px; }
+.review-desk .review-queue-item { display: block; width: 100%; text-align: left; border: 0; border-radius: 0; border-bottom: 1px solid var(--review-line); background: transparent; padding: 20px; }
+.review-desk .review-queue-item.selected { background: #fffef9; box-shadow: inset 3px 0 #93563d; }
+.review-queue-item > div { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 14px; }
+.review-queue-item time { color: #737b75; font-size: 10px; }
+.review-queue-item > strong { font: 15px ui-monospace, monospace; }
+.review-queue-item p { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin: 8px 0 10px; font-size: 13px; }
+.review-queue-item > small { display: block; color: #737b75; font-size: 10px; overflow-wrap: anywhere; line-height: 1.7; }
+.review-status { display: inline-block; padding: 4px 7px; font-size: 11px; line-height: 1.3; border: 1px solid #d5d9cc; color: #68705d; background: #f5f5eb; border-radius: 3px; }
+.review-status.requested { color: #81553a; background: #f7ecdc; border-color: #ebd9be; }
+.review-status.approved { color: #365e4d; background: #e6efe4; border-color: #ceddca; }
+.review-status.needs_information { color: #4e607a; background: #e8edf4; border-color: #cfd8e5; }
+.review-status.rejected { color: #885346; background: #f6e9e4; border-color: #e5d1c9; }
+.review-detail { padding: 30px clamp(20px, 3vw, 45px) 40px; min-width: 0; }
+.review-detail-heading { position: relative; border-bottom: 1px solid var(--review-line); padding-bottom: 23px; }
+.review-detail-heading h2 { font: 500 24px/1.6 "Songti SC", "SimSun", serif; margin: 0 0 12px; }
+.review-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 24px 0; gap: 20px; }
+.review-facts dt { color: #737b75; font-size: 11px; margin-bottom: 7px; }
+.review-facts dd { margin: 0; font-size: 13px; overflow-wrap: anywhere; }
+.review-block { padding: 20px 0; border-top: 1px solid var(--review-line); }
+.review-block h3, .review-decision h3 { font-size: 14px; font-weight: 600; margin: 0 0 14px; }
+.review-block p, .review-block li { font-size: 13px; line-height: 1.9; white-space: pre-wrap; overflow-wrap: anywhere; }
+.review-block p { margin: 8px 0; }
+.review-block small, .review-muted { color: #737b75; font-size: 11px; }
+.review-timeline { list-style: none; padding: 0; margin: 0; }
+.review-timeline > li { border-left: 1px solid #cbd2c5; padding: 0 0 16px 18px; position: relative; }
+.review-timeline > li::before { content: ""; position: absolute; left: -4px; top: 9px; width: 7px; height: 7px; border-radius: 50%; background: #788773; }
+.review-timeline > li > div { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; font-size: 11px; }
+.review-timeline time, .review-timeline span { color: #737b75; }
+.review-decision { background: #f3f4eb; padding: 23px; border: 1px solid var(--review-line); }
+.review-decision textarea { resize: vertical; line-height: 1.8; }
+.review-decision > p, .review-resolution { color: #697267; font-size: 12px; line-height: 1.9; }
+.review-decision > div { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.review-resolution { padding: 18px; border: 1px solid var(--review-line); background: #f3f4eb; }
+.review-alert, .review-notice { margin: 0 5% 20px; border-left: 3px solid #a4513e; background: #f6e5dc; padding: 14px 18px; font-size: 13px; }
+.review-notice { border-color: #42694c; background: #e9f0e3; }
+.review-empty { padding: 32px 20px; color: #737b75; font-size: 13px; line-height: 1.9; }
+@media (max-width: 760px) { .review-header { padding: 15px 20px; } .review-header > span:not(.review-private) { display: none; } .review-masthead { padding: 28px 20px; } .review-workspace { margin: 0 15px 30px; grid-template-columns: minmax(0, 1fr); } .review-queue { border-right: 0; border-bottom: 1px solid var(--review-line); } .review-queue-items { max-height: 260px; overflow-y: auto; } .review-detail { padding: 24px 20px; } .review-count { min-width: 75px; padding-left: 14px; } .review-count strong { font-size: 35px; } .review-decision { padding: 16px; } .review-decision > div > button { flex: 1 1 140px; } }
+@media (prefers-reduced-motion: reduce) { .review-desk * { scroll-behavior: auto; } }
+
+.review-decision select, .review-decision input { width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #bcc3b9; background: #fffef9; margin-bottom: 14px; color: #232c2c; }
+.review-status.processing { color: #4e607a; background: #e8edf4; }
+.review-status.closed { color: #365e4d; background: #e6efe4; }

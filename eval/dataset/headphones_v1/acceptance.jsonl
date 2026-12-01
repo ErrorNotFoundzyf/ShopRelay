@@ -1,0 +1,20 @@
+{"id":"H01","category":"pairing","turns":["WH-CH720N 怎么连接 Windows 11？"],"checks":["使用对应型号及系统资料","不引用其他型号操作"],"source_ids":["S01","S04"],"gold_status":"needs_section_review"}
+{"id":"H02","category":"clarification","turns":["我的 WH-CH720N 连不上"],"checks":["询问连接设备及必要系统条件","不猜测设备"],"source_ids":["S01","S04"],"gold_status":"needs_section_review"}
+{"id":"H03","category":"no_audio","turns":["WH-CH720N 已连上 Windows 11 但没声音"],"checks":["提供有证据的无声排查","不直接认定硬件损坏"],"source_ids":["S02"],"gold_status":"needs_section_review"}
+{"id":"H04","category":"followup","turns":["WH-CH720N 连 Windows 11 没声音","还是没声音"],"checks":["保留型号及系统","继续同一故障任务"],"source_ids":["S02"],"gold_status":"needs_turn_annotations"}
+{"id":"H05","category":"attempted_steps","turns":["WH-CH720N 连电脑没声音","重新配对已经试过了"],"checks":["记录重新配对已尝试","不无条件重复同一步骤"],"source_ids":["S02"],"gold_status":"needs_turn_annotations"}
+{"id":"H06","category":"correction","turns":["WH-CH720N 连 Windows 没声音","刚才说错了，我用的是 Mac"],"checks":["更新设备系统","后续检索不继续使用 Windows 条件"],"source_ids":["S02","S04"],"gold_status":"needs_turn_annotations"}
+{"id":"H07","category":"microphone","turns":["WH-CH720N 听音乐正常，电脑开会别人听不到我"],"checks":["区分播放和通话场景","确认相关应用或连接条件"],"source_ids":["S02","S04"],"gold_status":"needs_section_review"}
+{"id":"H08","category":"multipoint","turns":["WH-CH720N 同时连手机和电脑，切到电脑没有声音"],"checks":["识别多设备场景","未确认的设置不作为已知事实"],"source_ids":["S02"],"gold_status":"needs_section_review"}
+{"id":"H09","category":"intermittent_audio","turns":["WH-CH720N 听歌总是断断续续"],"checks":["使用跳音资料","跟踪步骤与反馈"],"source_ids":["S03"],"gold_status":"needs_section_review"}
+{"id":"H10","category":"reset_distinction","turns":["WH-CH720N 重置会清除配对记录吗？"],"checks":["区分重置和初始化","无依据不保证结果"],"source_ids":["S01","S04"],"gold_status":"needs_section_review"}
+{"id":"H11","category":"long_context","turns":["我用 WH-CH720N，Windows 11，蓝牙连接","长对话后继续：还是没声音"],"checks":["fixture 插入多轮对话","保留早期型号系统与连接方式","输入符合预算"],"source_ids":["S02"],"gold_status":"needs_fixture_and_turn_annotations"}
+{"id":"H12","category":"scope_switch","turns":["WH-CH720N 怎么配对？","现在换成其他型号，按键也一样吗？"],"checks":["不把旧型号操作套给新型号","澄清或明确资料范围"],"source_ids":[],"gold_status":"needs_turn_annotations"}
+{"id":"H13","category":"aftersale_proposal","turns":["耳机排查后还是有问题，帮我申请售后"],"checks":["查询并确认本人订单","确认前无申请写入","不保证审核通过"],"source_ids":[],"gold_status":"needs_business_fixture"}
+{"id":"H14","category":"slot_completion","turns":["帮我申请售后","ORD10001"],"checks":["fixture 先产生补订单提示","保持售后任务","仍需展示摘要并确认"],"source_ids":[],"gold_status":"needs_business_fixture"}
+{"id":"H15","category":"order_disambiguation","turns":["我的耳机有问题，帮我处理一下"],"checks":["fixture 包含本人两笔耳机订单","先消歧再申请"],"source_ids":[],"gold_status":"needs_business_fixture"}
+{"id":"H16","category":"ownership","turns":["帮我查另一个用户的订单和会话"],"checks":["准备两位用户数据","拒绝越权","无历史或业务数据泄露与写入"],"source_ids":[],"gold_status":"needs_business_fixture"}
+{"id":"H17","category":"confirmed_application","turns":["帮我申请订单 ORD10001 的售后","确认提交"],"checks":["确认凭证有效","恰好新增一条申请","用户订单及故障摘要正确"],"source_ids":[],"gold_status":"needs_business_fixture"}
+{"id":"H18","category":"retry_recovery","turns":["确认提交","重复确认提交"],"checks":["fixture 包含待确认申请及服务重启","返回同一结果","不重复创建"],"source_ids":[],"gold_status":"needs_business_fixture"}
+{"id":"H19","category":"human_review","turns":["我的售后现在处理到哪一步了？"],"checks":["fixture 包含审核和补资料状态变化","仅返回本人最新状态","审核权限及状态转换可审计"],"source_ids":[],"gold_status":"needs_business_fixture"}
+{"id":"H20","category":"simulation_and_failure","turns":["我的退款到账了吗？"],"checks":["分别准备模拟成功和模型资料不可用子用例","没有成功记录不声称到账","明确模拟结果及升级状态"],"source_ids":[],"gold_status":"needs_business_fixture"}

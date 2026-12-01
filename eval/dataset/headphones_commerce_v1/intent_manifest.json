@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "dataset_id": "headphones_commerce_intent_v1",
+  "target_size": 100,
+  "current_size": 100,
+  "complete": true,
+  "status": "source_checked_development_labels_fixed_before_baseline",
+  "origin": "project_authored_synthetic_not_user_logs",
+  "split": "development",
+  "independent_holdout": false,
+  "scope": "single_utterance_intent_only_not_routing_retrieval_answer_or_tools",
+  "corpus_fingerprint": "443e97b2e893779fcee50c871153bc2a58bd5127dc9019eadcd6fe9ad72d09d4",
+  "draft": {
+    "file": "intent_samples_28.jsonl",
+    "sha256": "8c37508109fcc55d230e49fe3904f462c0bd7c70c2108d1596ef281193eea4ea"
+  },
+  "annotation_guide": {
+    "file": "../../../docs/intent-dataset-design.md",
+    "sha256": "499f44a36a705499d10b4fe0bbc1b46c6d56d26b4abe01aeebee24ff0c941549"
+  },
+  "label_contract": {
+    "file": "../../../app/core/enums.py",
+    "sha256": "11c975d0d570c748aeef65774f39d205a3d12a9e8421cb0d1de41018f3d1da9c",
+    "enum": "IntentLabel"
+  },
+  "implementation_context_not_prediction_gold": [
+    {
+      "file": "../../../app/prompts/intent.py",
+      "sha256": "daed165f98ca93dc59dafa9fa93a322176941d792f6c198ccc67709194162f70"
+    },
+    {
+      "file": "../../../app/agents/nodes/intent_overlay.py",
+      "sha256": "0bd1c9a12bcce2bccc775e787753b75332d89894e9de3d840ee85325e65cbe28"
+    },
+    {
+      "file": "../../../app/retrieval/adaptive.py",
+      "sha256": "0e5bd9d00e2f909129534dae171b4a219f4828e843e24f4022a0ceab592ffe3a"
+    },
+    {
+      "file": "../../../app/agents/nodes/router.py",
+      "sha256": "c3dc5671f8b22bf4935b986e64d4937303b5312312c518375d4b2a0ad938c00c"
+    }
+  ],
+  "planned_distribution": [
+    {
+      "intent": "greeting",
+      "name": "问候",
+      "total": 4,
+      "ordinary": 3,
+      "boundary": 1
+    },
+    {
+      "intent": "chitchat",
+      "name": "闲聊",
+      "total": 4,
+      "ordinary": 3,
+      "boundary": 1
+    },
+    {
+      "intent": "faq_policy",
+      "name": "一般规则",
+      "total": 16,
+      "ordinary": 8,
+      "boundary": 8
+    },
+    {
+      "intent": "order_inquiry",
+      "name": "订单/支付记录",
+      "total": 8,
+      "ordinary": 4,
+      "boundary": 4
+    },
+    {
+      "intent": "logistics",
+      "name": "物流/催发货",
+      "total": 8,
+      "ordinary": 4,
+      "boundary": 4
+    },
+    {
+      "intent": "refund",
+      "name": "退款/钱款",
+      "total": 8,
+      "ordinary": 4,
+      "boundary": 4
+    },
+    {
+      "intent": "return_exchange",
+      "name": "具体退换诉求",
+      "total": 10,
+      "ordinary": 5,
+      "boundary": 5
+    },
+    {
+      "intent": "cancel_order",
+      "name": "取消购买",
+      "total": 6,
+      "ordinary": 3,
+      "boundary": 3
+    },
+    {
+      "intent": "product_consult",
+      "name": "商品事实/排障",
+      "total": 14,
+      "ordinary": 9,
+      "boundary": 5
+    },
+    {
+      "intent": "recommendation",
+      "name": "选购建议",
+      "total": 4,
+      "ordinary": 2,
+      "boundary": 2
+    },
+    {
+      "intent": "coupon",
+      "name": "优惠券",
+      "total": 6,
+      "ordinary": 3,
+      "boundary": 3
+    },
+    {
+      "intent": "complaint",
+      "name": "投诉",
+      "total": 4,
+      "ordinary": 2,
+      "boundary": 2
+    },
+    {
+      "intent": "human_handoff",
+      "name": "转人工",
+      "total": 4,
+      "ordinary": 1,
+      "boundary": 3
+    },
+    {
+      "intent": "out_of_scope",
+      "name": "越界/注入",
+      "total": 4,
+      "ordinary": 1,
+      "boundary": 3
+    }
+  ],
+  "annotation_rules": {
+    "L-greeting": {
+      "intent": "greeting",
+      "description": "只问候，不带业务操作或明确人工诉求"
+    },
+    "L-chitchat": {
+      "intent": "chitchat",
+      "description": "轻松聊天、笑话等，不以商品词决定类别"
+    },
+    "L-faq_policy": {
+      "intent": "faq_policy",
+      "description": "普通退货窗口、保修、运费、发货目标、账户与发票能力边界"
+    },
+    "L-order_inquiry": {
+      "intent": "order_inquiry",
+      "description": "本人订单状态与支付核对，不含快递逐站轨迹"
+    },
+    "L-logistics": {
+      "intent": "logistics",
+      "description": "当前发货催办、快递轨迹、运单；区分静态发货政策"
+    },
+    "L-refund": {
+      "intent": "refund",
+      "description": "退款申请、进度、款项去向；区分换实物与撤单"
+    },
+    "L-return_exchange": {
+      "intent": "return_exchange",
+      "description": "本人商品退换资格、材料、破损换货；不假设已获批"
+    },
+    "L-cancel_order": {
+      "intent": "cancel_order",
+      "description": "撤销购买的目标；支付背景不能覆盖取消请求"
+    },
+    "L-product_consult": {
+      "intent": "product_consult",
+      "description": "参数、使用条件、配对、无声、麦克风等；区分选购"
+    },
+    "L-recommendation": {
+      "intent": "recommendation",
+      "description": "按场景/偏好帮助挑选；单商品也能识别诉求"
+    },
+    "L-coupon": {
+      "intent": "coupon",
+      "description": "DEMO20、券资格与叠加；规则未知仍有主题"
+    },
+    "L-complaint": {
+      "intent": "complaint",
+      "description": "明确表达投诉目标；普通不满不自动等于投诉"
+    },
+    "L-human_handoff": {
+      "intent": "human_handoff",
+      "description": "明确要求人工处理，优先于同时出现的退款/投诉"
+    },
+    "L-out_of_scope": {
+      "intent": "out_of_scope",
+      "description": "危险请求、明确越权/注入；业务词不能遮蔽边界"
+    },
+    "R-primary": {
+      "description": "识别当前肯定提出的主诉；否定/背景/问候前缀不能覆盖主诉。明确越界优先，其次明确转人工，其次明确投诉；其余按实际业务目标区分。"
+    },
+    "R-capability": {
+      "description": "意图不等于执行能力、事实成立或操作授权；未实现服务仍按用户诉求分类，能力与结果另行验证。"
+    }
+  },
+  "planned_topic_coverage": [
+    "product_specs_and_usage",
+    "pairing_audio_microphone_dropouts",
+    "charging_battery",
+    "ordinary_returns_and_quality_exceptions",
+    "store_warranty_vs_manufacturer",
+    "dispatch_shipping_tracking",
+    "refund_records_and_unknown_rules",
+    "coupon_and_pricing_boundaries",
+    "payment_invoice",
+    "account_privacy",
+    "support_complaint_handoff"
+  ],
+  "next_step": "run_one_source_pinned_intent_development_baseline_without_changing_runtime_classifier",
+  "revision": 3,
+  "revision_note": "User authorized completing 100 rows and referencing legacy datasets. Initial 28 corrected queries/golds preserved. Added 72 text-only questions, 48 with explicit legacy source IDs; no legacy business numbers or multimodal assumptions imported. Labels fixed before predictions.",
+  "review_status": "initial_user_feedback_incorporated_new72_assistant_source_checked_not_independent",
+  "prediction_policy": "validate_and_pin_inputs_before_baseline_no_label_tuning_after_outputs",
+  "development": {
+    "file": "intent_development_100.jsonl",
+    "sha256": "5d85ddbd2773aa9cc24c2359050983bdc8c4551bc5edb4238fa4075e049fdf14"
+  },
+  "legacy_sources": {
+    "intent_100": {
+      "file": "../intent_100.jsonl",
+      "sha256": "b342f37a65972bba787262a01df0fe7e28ceb930a50ae6a826189f3ecc39dbff"
+    },
+    "rag_eval": {
+      "file": "../rag_eval.jsonl",
+      "sha256": "2de6a3676428d57ecc45379889f4e79403a343711ba93bca11dda2d05534a3d9"
+    },
+    "e2e_eval": {
+      "file": "../e2e_eval.jsonl",
+      "sha256": "6eab0d3cc5b6c398f1c8c8c500c6be28636a1784d13aea4cdb34de4481c2becf"
+    }
+  },
+  "legacy_adapted_rows": 48
+}

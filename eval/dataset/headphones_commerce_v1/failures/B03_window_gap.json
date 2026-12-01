@@ -1,0 +1,25 @@
+{
+  "id": "B03",
+  "turn": 3,
+  "input": "先问一下，收到第五天已经拆封，还能申请普通退货吗？",
+  "answer": "可以提出普通退货申请，但拆封本身不能保证一定通过。按本店规则，WH-CH720N 拆开包装不会自动导致申请被拒绝，人工会核对试用情况、是否有损伤、配件是否齐全以及你的实际诉求（[wh_ch720n_return_opened_00]）。你收到第五天，仍在普通退货申请窗口内，可以说明本人订单、商品状态、配件情况和退货诉求后提交申请；但提交申请不等于批准（[wh_ch720n_return_general_01]）。如果实际是质量问题，应单独按质量问题受理，不因拆封或普通退货窗口结束被机械拒绝，但也不等于保证免费退换（[wh_ch720n_return_opened_01]）。如需进一步核对，请提供订单号或转人工。",
+  "retrieved_chunks": [
+    {
+      "chunk_id": "wh_ch720n_return_opened_00",
+      "document_id": "wh_ch720n_return_opened",
+      "content": "对于本店 WH-CH720N,拆开包装不自动导致申请被拒绝。人工需要核对试用情况、损伤、配件与实际诉求,不能仅凭“拆封”一个词保证可退或断定不能退。"
+    },
+    {
+      "chunk_id": "wh_ch720n_return_general_01",
+      "document_id": "wh_ch720n_return_general",
+      "content": "用户可说明本人订单、商品状态、配件情况和退货诉求;提交申请不等于批准。当前故障申请入口不代表已经具备所有普通退货执行能力,没有成功记录时不得声称办理完成。"
+    },
+    {
+      "chunk_id": "wh_ch720n_return_opened_01",
+      "document_id": "wh_ch720n_return_opened",
+      "content": "普通原因退货与疑似质量问题应分别判断。质量问题单独受理,不因拆封或普通退货 7 天窗口结束被机械拒绝,也不等于保证免费退换。"
+    }
+  ],
+  "expected_missing_chunk": "wh_ch720n_return_general_00",
+  "diagnosis": "Document IDs matched but the time-window fact was absent. Original structural run did not detect this."
+}

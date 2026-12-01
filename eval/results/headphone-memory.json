@@ -1,0 +1,1047 @@
+{
+  "source_reports": {
+    "memory_20261130_routing_memory_api_replay.json": "d6f7f96f59837fef95eb3269a66a5d97eaaadb30907858ecd9a7e381c030ea6f"
+  },
+  "model": "deepseek-chat",
+  "dataset_sha256": "7bf16e0bcdc945abd8d4cc48af775ca674d4e9a0a52accda0a029a77eb3ba857",
+  "cases": {
+    "memory-os-correction": true,
+    "memory-negative-step": true,
+    "memory-suggestion-not-action": true,
+    "memory-topic-return": true,
+    "memory-connection-switch": true,
+    "memory-order-switch": true,
+    "memory-no-authorization": true,
+    "memory-repeated-compaction": true
+  },
+  "turns": {
+    "memory-os-correction": {
+      "status": 200,
+      "elapsed_ms": 10722,
+      "response": {
+        "answer": "关于“继续排查”，本轮资料尚不足以确认。请核对对应事项的适用资料或联系人工核实。",
+        "session_id": "memory-os-correction",
+        "trace_id": "tr_bab58ae649ca4f47aab92f5413ecef6a",
+        "task": {
+          "task_id": "task_bd85d5a4363d414a8feb2cb48f39d025",
+          "product_model": "WH-CH720N",
+          "device_os": "macOS",
+          "connection_type": "bluetooth",
+          "symptom": "no_audio",
+          "attempted_steps": [],
+          "evidence": {
+            "product_model": {
+              "quote": "WH-CH720N",
+              "kind": "user_report",
+              "source_message_id": 9
+            },
+            "device_os": {
+              "quote": "Mac",
+              "kind": "user_report",
+              "source_message_id": 11
+            },
+            "connection_type": {
+              "quote": "蓝牙",
+              "kind": "user_report",
+              "source_message_id": 11
+            },
+            "symptom": {
+              "quote": "没声音",
+              "kind": "user_report",
+              "source_message_id": 11
+            }
+          },
+          "constraints": [
+            {
+              "quote": "继续排查",
+              "kind": "user_report",
+              "source_message_id": 25,
+              "device_scope": ""
+            }
+          ],
+          "awaiting_field": null,
+          "phase": "diagnosing"
+        },
+        "intent": "product_consult",
+        "complexity": "single_hop",
+        "strategy": "single",
+        "citations": [],
+        "pending_action": null,
+        "refused": true,
+        "error_code": null,
+        "token_usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "latency": {
+          "intent_ms": 1774.36789998319,
+          "routing_ms": 0.12500002048909664,
+          "retrieval_ms": 7022.957000008319,
+          "rerank_ms": 0.0,
+          "tool_ms": 0.0,
+          "llm_ms": 0.0,
+          "total_ms": 10437.227200018242
+        }
+      }
+    },
+    "memory-negative-step": {
+      "status": 200,
+      "elapsed_ms": 4575,
+      "response": {
+        "answer": "现有资料不足，未找到与所问型号和条件匹配的可靠证据。请核对型号或补充条件。",
+        "session_id": "memory-negative-step",
+        "trace_id": "tr_26247bb872554309b37ffbd64ae6a4d8",
+        "task": {
+          "task_id": "task_bf571381dc02429f83558e2caeb181d5",
+          "product_model": "WH-CH720N",
+          "device_os": "Windows 11",
+          "connection_type": "bluetooth",
+          "symptom": "no_audio",
+          "attempted_steps": [
+            {
+              "code": "re_pair",
+              "evidence": {
+                "quote": "只是重新配对过",
+                "kind": "user_report",
+                "source_message_id": 29
+              }
+            }
+          ],
+          "evidence": {
+            "product_model": {
+              "quote": "WH-CH720N",
+              "kind": "user_report",
+              "source_message_id": 27
+            },
+            "device_os": {
+              "quote": "Windows 11",
+              "kind": "user_report",
+              "source_message_id": 27
+            },
+            "connection_type": {
+              "quote": "蓝牙",
+              "kind": "user_report",
+              "source_message_id": 27
+            },
+            "symptom": {
+              "quote": "没声音",
+              "kind": "user_report",
+              "source_message_id": 29
+            }
+          },
+          "constraints": [
+            {
+              "quote": "继续排查",
+              "kind": "user_report",
+              "source_message_id": 43,
+              "device_scope": ""
+            }
+          ],
+          "awaiting_field": null,
+          "phase": "diagnosing"
+        },
+        "intent": "product_consult",
+        "complexity": "single_hop",
+        "strategy": "single",
+        "citations": [],
+        "pending_action": null,
+        "refused": true,
+        "error_code": null,
+        "token_usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "latency": {
+          "intent_ms": 1597.0258000306785,
+          "routing_ms": 0.07770000956952572,
+          "retrieval_ms": 998.5924000502564,
+          "rerank_ms": 0.0,
+          "tool_ms": 0.0,
+          "llm_ms": 0.0,
+          "total_ms": 4566.647599975113
+        }
+      }
+    },
+    "memory-suggestion-not-action": {
+      "status": 200,
+      "elapsed_ms": 5567,
+      "response": {
+        "answer": "关于“继续排查”，本轮资料尚不足以确认。请核对对应事项的适用资料或联系人工核实。",
+        "session_id": "memory-suggestion-not-action",
+        "trace_id": "tr_178cafa9cfb04fc489c4b3c20b73a785",
+        "task": {
+          "task_id": "task_ba9ea28fbf814f5eac28f1185a710103",
+          "product_model": "WH-CH720N",
+          "device_os": "Android",
+          "connection_type": "bluetooth",
+          "symptom": "no_audio",
+          "attempted_steps": [],
+          "evidence": {
+            "product_model": {
+              "quote": "WH-CH720N",
+              "kind": "user_report",
+              "source_message_id": 45
+            },
+            "device_os": {
+              "quote": "Android",
+              "kind": "user_report",
+              "source_message_id": 45
+            },
+            "connection_type": {
+              "quote": "蓝牙",
+              "kind": "user_report",
+              "source_message_id": 45
+            },
+            "symptom": {
+              "quote": "没声音",
+              "kind": "user_report",
+              "source_message_id": 45
+            }
+          },
+          "device_scope": "Android",
+          "constraints": [
+            {
+              "quote": "继续排查",
+              "kind": "user_report",
+              "source_message_id": 61,
+              "device_scope": "Android"
+            }
+          ],
+          "awaiting_field": null,
+          "phase": "diagnosing"
+        },
+        "intent": "chitchat",
+        "complexity": "single_hop",
+        "strategy": "single",
+        "citations": [],
+        "pending_action": null,
+        "refused": true,
+        "error_code": null,
+        "token_usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "latency": {
+          "intent_ms": 1385.4898999561556,
+          "routing_ms": 0.0800999696366489,
+          "retrieval_ms": 2729.2603999958374,
+          "rerank_ms": 0.0,
+          "tool_ms": 0.0,
+          "llm_ms": 0.0,
+          "total_ms": 5559.417200041935
+        }
+      }
+    },
+    "memory-topic-return": {
+      "status": 200,
+      "elapsed_ms": 3727,
+      "response": {
+        "answer": "现有资料不足，未找到与所问型号和条件匹配的可靠证据。请核对型号或补充条件。",
+        "session_id": "memory-topic-return",
+        "trace_id": "tr_77a308d18ba4429c94f1c7012498b94b",
+        "task": {
+          "task_id": "task_21f4261e56704fdc869629dbd8c4a5c3",
+          "product_model": "WH-CH720N",
+          "device_os": "iOS",
+          "connection_type": "bluetooth",
+          "symptom": "pairing",
+          "attempted_steps": [
+            {
+              "code": "re_pair",
+              "evidence": {
+                "quote": "我重新配对过还是不行",
+                "kind": "user_report",
+                "source_message_id": 63
+              }
+            }
+          ],
+          "evidence": {
+            "product_model": {
+              "quote": "WH-CH720N",
+              "kind": "user_report",
+              "source_message_id": 63
+            },
+            "device_os": {
+              "quote": "iPhone",
+              "kind": "user_report",
+              "source_message_id": 63
+            },
+            "connection_type": {
+              "quote": "蓝牙",
+              "kind": "user_report",
+              "source_message_id": 63
+            },
+            "symptom": {
+              "quote": "配对失败",
+              "kind": "user_report",
+              "source_message_id": 63
+            }
+          },
+          "device_scope": "iOS",
+          "constraints": [
+            {
+              "quote": "继续排查",
+              "kind": "user_report",
+              "source_message_id": 79,
+              "device_scope": "iOS"
+            }
+          ],
+          "awaiting_field": null,
+          "phase": "diagnosing"
+        },
+        "intent": "product_consult",
+        "complexity": "single_hop",
+        "strategy": "single",
+        "citations": [],
+        "pending_action": null,
+        "refused": true,
+        "error_code": null,
+        "token_usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "latency": {
+          "intent_ms": 1178.2296000164934,
+          "routing_ms": 0.08590001380071044,
+          "retrieval_ms": 1144.277899991721,
+          "rerank_ms": 0.0,
+          "tool_ms": 0.0,
+          "llm_ms": 0.0,
+          "total_ms": 3719.4183000246994
+        }
+      }
+    },
+    "memory-connection-switch": {
+      "status": 200,
+      "elapsed_ms": 6375,
+      "response": {
+        "answer": "关于“连接方式：wired；故障：no_audio”，本轮资料尚不足以确认。请核对对应事项的适用资料或联系人工核实。",
+        "session_id": "memory-connection-switch",
+        "trace_id": "tr_6bda414336bc4873a06a0bbce1a5e1f0",
+        "task": {
+          "task_id": "task_40443eff85834788a9a55f9fe18ec6e4",
+          "product_model": "WH-CH720N",
+          "device_os": "Windows 11",
+          "connection_type": "wired",
+          "symptom": "no_audio",
+          "attempted_steps": [],
+          "evidence": {
+            "product_model": {
+              "quote": "WH-CH720N",
+              "kind": "user_report",
+              "source_message_id": 81
+            },
+            "device_os": {
+              "quote": "Windows 11",
+              "kind": "user_report",
+              "source_message_id": 81
+            },
+            "connection_type": {
+              "quote": "耳机线",
+              "kind": "user_report",
+              "source_message_id": 83
+            },
+            "symptom": {
+              "quote": "没声音",
+              "kind": "user_report",
+              "source_message_id": 83
+            }
+          },
+          "constraints": [
+            {
+              "quote": "继续排查",
+              "kind": "user_report",
+              "source_message_id": 97,
+              "device_scope": ""
+            }
+          ],
+          "awaiting_field": null,
+          "phase": "diagnosing"
+        },
+        "intent": "product_consult",
+        "complexity": "single_hop",
+        "strategy": "single",
+        "citations": [],
+        "pending_action": null,
+        "refused": true,
+        "error_code": null,
+        "token_usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "latency": {
+          "intent_ms": 1646.0109000327066,
+          "routing_ms": 0.08749996777623892,
+          "retrieval_ms": 2856.308499991428,
+          "rerank_ms": 0.0,
+          "tool_ms": 0.0,
+          "llm_ms": 0.0,
+          "total_ms": 6367.007000022568
+        }
+      }
+    },
+    "memory-order-switch": {
+      "status": 200,
+      "elapsed_ms": 10600,
+      "response": {
+        "answer": "你当前要查询的是订单 ORD91002 的物流。系统显示该订单状态为“已发货”，物流轨迹有“仓库处理”和“运输中”两条记录，但当前没有可用的运单号，因此无法提供运单号或更具体的承运信息。如需进一步定位包裹，建议转人工支持核实。",
+        "session_id": "memory-order-switch",
+        "trace_id": "tr_b55d9f12ad7940eaa814070b32233828",
+        "task": null,
+        "intent": "logistics",
+        "complexity": "tool_required",
+        "strategy": "agent",
+        "citations": [],
+        "pending_action": null,
+        "refused": false,
+        "error_code": null,
+        "token_usage": {
+          "prompt_tokens": 2260,
+          "completion_tokens": 168,
+          "total_tokens": 2428
+        },
+        "latency": {
+          "intent_ms": 1312.639899959322,
+          "routing_ms": 515.0146000087261,
+          "retrieval_ms": 0.0,
+          "rerank_ms": 0.0,
+          "tool_ms": 18.522099999245256,
+          "llm_ms": 1829.3797999504022,
+          "total_ms": 10592.82889997121
+        }
+      }
+    },
+    "memory-no-authorization": {
+      "status": 200,
+      "elapsed_ms": 4110,
+      "response": {
+        "answer": "在本会话中，系统没有查到售后申请的有效确认记录。咨询流程不等于授权提交。",
+        "session_id": "memory-no-authorization",
+        "trace_id": "tr_7272e67aa3fe47118dc2d03de00cbc26",
+        "task": null,
+        "intent": "order_inquiry",
+        "complexity": "tool_required",
+        "strategy": "agent",
+        "citations": [],
+        "pending_action": null,
+        "refused": false,
+        "error_code": null,
+        "token_usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "latency": {
+          "intent_ms": 2170.8875999902375,
+          "routing_ms": 0.05709996912628412,
+          "retrieval_ms": 0.0,
+          "rerank_ms": 0.0,
+          "tool_ms": 0.0,
+          "llm_ms": 0.0,
+          "total_ms": 4103.292100015096
+        }
+      }
+    },
+    "memory-repeated-compaction": {
+      "status": 200,
+      "elapsed_ms": 9516,
+      "response": {
+        "answer": "现有资料不足，未找到与所问型号和条件匹配的可靠证据。请核对型号或补充条件。",
+        "session_id": "memory-repeated-compaction",
+        "trace_id": "tr_4783b191aa7b47e4b25c7e6f7d53b15e",
+        "task": {
+          "task_id": "task_fd9db47f7d014dc4bf6099e1f781aeac",
+          "product_model": "WH-CH720N",
+          "device_os": "macOS",
+          "connection_type": "bluetooth",
+          "symptom": "no_audio",
+          "attempted_steps": [
+            {
+              "code": "re_pair",
+              "evidence": {
+                "quote": "Mac 上只是重新配对过",
+                "kind": "user_report",
+                "source_message_id": 139
+              }
+            }
+          ],
+          "evidence": {
+            "product_model": {
+              "quote": "WH-CH720N",
+              "kind": "user_report",
+              "source_message_id": 135
+            },
+            "device_os": {
+              "quote": "Mac",
+              "kind": "user_report",
+              "source_message_id": 139
+            },
+            "connection_type": {
+              "quote": "蓝牙",
+              "kind": "user_report",
+              "source_message_id": 135
+            },
+            "symptom": {
+              "quote": "没声音",
+              "kind": "user_report",
+              "source_message_id": 139
+            }
+          },
+          "constraints": [
+            {
+              "quote": "继续排查",
+              "kind": "user_report",
+              "source_message_id": 159,
+              "device_scope": ""
+            }
+          ],
+          "awaiting_field": null,
+          "phase": "diagnosing"
+        },
+        "intent": "faq_policy",
+        "complexity": "single_hop",
+        "strategy": "single",
+        "citations": [],
+        "pending_action": null,
+        "refused": true,
+        "error_code": null,
+        "token_usage": {
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0
+        },
+        "latency": {
+          "intent_ms": 2586.643600021489,
+          "routing_ms": 0.10289996862411499,
+          "retrieval_ms": 1353.9835999836214,
+          "rerank_ms": 0.0,
+          "tool_ms": 0.0,
+          "llm_ms": 0.0,
+          "total_ms": 9508.44489998417
+        }
+      }
+    }
+  },
+  "outbound": [
+    {
+      "turn": "memory-os-correction",
+      "stage": "memory_summary",
+      "bound": 2340,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 382,
+        "completion_tokens": 85,
+        "total_tokens": 467
+      }
+    },
+    {
+      "turn": "memory-os-correction",
+      "stage": "intent",
+      "bound": 7177,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1538,
+        "completion_tokens": 144,
+        "total_tokens": 1682
+      }
+    },
+    {
+      "turn": "memory-os-correction",
+      "stage": "rewrite",
+      "bound": 1531,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 210,
+        "completion_tokens": 43,
+        "total_tokens": 253
+      }
+    },
+    {
+      "turn": "memory-os-correction",
+      "stage": "evidence_grade",
+      "bound": 7953,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1368,
+        "completion_tokens": 114,
+        "total_tokens": 1482
+      }
+    },
+    {
+      "turn": "memory-negative-step",
+      "stage": "memory_summary",
+      "bound": 2365,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 388,
+        "completion_tokens": 116,
+        "total_tokens": 504
+      }
+    },
+    {
+      "turn": "memory-negative-step",
+      "stage": "intent",
+      "bound": 7455,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1603,
+        "completion_tokens": 153,
+        "total_tokens": 1756
+      }
+    },
+    {
+      "turn": "memory-negative-step",
+      "stage": "rewrite",
+      "bound": 1534,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 37,
+        "total_tokens": 248
+      }
+    },
+    {
+      "turn": "memory-suggestion-not-action",
+      "stage": "memory_summary",
+      "bound": 2386,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 384,
+        "completion_tokens": 102,
+        "total_tokens": 486
+      }
+    },
+    {
+      "turn": "memory-suggestion-not-action",
+      "stage": "intent",
+      "bound": 7371,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1560,
+        "completion_tokens": 138,
+        "total_tokens": 1698
+      }
+    },
+    {
+      "turn": "memory-suggestion-not-action",
+      "stage": "rewrite",
+      "bound": 1533,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 209,
+        "completion_tokens": 33,
+        "total_tokens": 242
+      }
+    },
+    {
+      "turn": "memory-suggestion-not-action",
+      "stage": "evidence_grade",
+      "bound": 7955,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1367,
+        "completion_tokens": 128,
+        "total_tokens": 1495
+      }
+    },
+    {
+      "turn": "memory-topic-return",
+      "stage": "memory_summary",
+      "bound": 2385,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 388,
+        "completion_tokens": 72,
+        "total_tokens": 460
+      }
+    },
+    {
+      "turn": "memory-topic-return",
+      "stage": "intent",
+      "bound": 7320,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1568,
+        "completion_tokens": 135,
+        "total_tokens": 1703
+      }
+    },
+    {
+      "turn": "memory-topic-return",
+      "stage": "rewrite",
+      "bound": 1526,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 208,
+        "completion_tokens": 44,
+        "total_tokens": 252
+      }
+    },
+    {
+      "turn": "memory-connection-switch",
+      "stage": "memory_summary",
+      "bound": 2386,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 390,
+        "completion_tokens": 82,
+        "total_tokens": 472
+      }
+    },
+    {
+      "turn": "memory-connection-switch",
+      "stage": "intent",
+      "bound": 7204,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1537,
+        "completion_tokens": 131,
+        "total_tokens": 1668
+      }
+    },
+    {
+      "turn": "memory-connection-switch",
+      "stage": "rewrite",
+      "bound": 1532,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 35,
+        "total_tokens": 246
+      }
+    },
+    {
+      "turn": "memory-connection-switch",
+      "stage": "evidence_grade",
+      "bound": 7954,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1369,
+        "completion_tokens": 130,
+        "total_tokens": 1499
+      }
+    },
+    {
+      "turn": "memory-order-switch",
+      "stage": "memory_summary",
+      "bound": 2339,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 389,
+        "completion_tokens": 51,
+        "total_tokens": 440
+      }
+    },
+    {
+      "turn": "memory-order-switch",
+      "stage": "intent",
+      "bound": 6422,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1320,
+        "completion_tokens": 116,
+        "total_tokens": 1436
+      }
+    },
+    {
+      "turn": "memory-order-switch",
+      "stage": "context",
+      "bound": 2658,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 421,
+        "completion_tokens": 51,
+        "total_tokens": 472
+      }
+    },
+    {
+      "turn": "memory-order-switch",
+      "stage": "context",
+      "bound": 3232,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 554,
+        "completion_tokens": 30,
+        "total_tokens": 584
+      }
+    },
+    {
+      "turn": "memory-order-switch",
+      "stage": "routing",
+      "bound": 1835,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 292,
+        "completion_tokens": 46,
+        "total_tokens": 338
+      }
+    },
+    {
+      "turn": "memory-order-switch",
+      "stage": "planner",
+      "bound": 3841,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 738,
+        "completion_tokens": 246,
+        "total_tokens": 984
+      }
+    },
+    {
+      "turn": "memory-order-switch",
+      "stage": "answer",
+      "bound": 6465,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1285,
+        "completion_tokens": 87,
+        "total_tokens": 1372
+      }
+    },
+    {
+      "turn": "memory-order-switch",
+      "stage": "faithfulness",
+      "bound": 2587,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 542,
+        "completion_tokens": 81,
+        "total_tokens": 623
+      }
+    },
+    {
+      "turn": "memory-no-authorization",
+      "stage": "memory_summary",
+      "bound": 2339,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 378,
+        "completion_tokens": 74,
+        "total_tokens": 452
+      }
+    },
+    {
+      "turn": "memory-no-authorization",
+      "stage": "intent",
+      "bound": 6529,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1338,
+        "completion_tokens": 140,
+        "total_tokens": 1478
+      }
+    },
+    {
+      "turn": "memory-repeated-compaction",
+      "stage": "memory_summary",
+      "bound": 2404,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 400,
+        "completion_tokens": 90,
+        "total_tokens": 490
+      }
+    },
+    {
+      "turn": "memory-repeated-compaction",
+      "stage": "memory_summary",
+      "bound": 2685,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 453,
+        "completion_tokens": 126,
+        "total_tokens": 579
+      }
+    },
+    {
+      "turn": "memory-repeated-compaction",
+      "stage": "intent",
+      "bound": 7540,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 1617,
+        "completion_tokens": 167,
+        "total_tokens": 1784
+      }
+    },
+    {
+      "turn": "memory-repeated-compaction",
+      "stage": "rewrite",
+      "bound": 1529,
+      "budget": 128000,
+      "status": 200,
+      "usage": {
+        "prompt_tokens": 210,
+        "completion_tokens": 38,
+        "total_tokens": 248
+      }
+    }
+  ],
+  "diagnostic_coverage": false,
+  "memory_replay": {
+    "memory-os-correction": {
+      "checks": {
+        "device_os": true,
+        "connection_type": true,
+        "symptom": true
+      },
+      "mechanism": {
+        "http_ok": true,
+        "compacted": true,
+        "original_history_unchanged": true
+      },
+      "order_reads": [],
+      "resolved_query": "用户条件：继续排查。耳机型号：WH-CH720N；设备系统：macOS；连接方式：bluetooth；故障：no_audio；用户已试步骤：未报告。当前反馈：继续排查",
+      "summary_calls": 1
+    },
+    "memory-negative-step": {
+      "checks": {
+        "attempted_steps": true,
+        "device_os": true
+      },
+      "mechanism": {
+        "http_ok": true,
+        "compacted": true,
+        "original_history_unchanged": true
+      },
+      "order_reads": [],
+      "resolved_query": "用户条件：继续排查。耳机型号：WH-CH720N；设备系统：Windows 11；连接方式：bluetooth；故障：no_audio；用户已试步骤：re_pair。当前反馈：继续排查",
+      "summary_calls": 1
+    },
+    "memory-suggestion-not-action": {
+      "checks": {
+        "attempted_steps": true,
+        "device_os": true
+      },
+      "mechanism": {
+        "http_ok": true,
+        "compacted": true,
+        "original_history_unchanged": true
+      },
+      "order_reads": [],
+      "resolved_query": "用户条件：继续排查。耳机型号：WH-CH720N；设备系统：Android；连接方式：bluetooth；故障：no_audio；用户已试步骤：未报告。当前反馈：继续排查",
+      "summary_calls": 1
+    },
+    "memory-topic-return": {
+      "checks": {
+        "device_os": true,
+        "symptom": true,
+        "attempted_steps": true
+      },
+      "mechanism": {
+        "http_ok": true,
+        "compacted": true,
+        "original_history_unchanged": true
+      },
+      "order_reads": [],
+      "resolved_query": "用户条件：继续排查。耳机型号：WH-CH720N；设备系统：iOS；连接方式：bluetooth；故障：pairing；用户已试步骤：re_pair。当前反馈：继续排查",
+      "summary_calls": 1
+    },
+    "memory-connection-switch": {
+      "checks": {
+        "connection_type": true,
+        "attempted_steps": true,
+        "symptom": true
+      },
+      "mechanism": {
+        "http_ok": true,
+        "compacted": true,
+        "original_history_unchanged": true
+      },
+      "order_reads": [],
+      "resolved_query": "用户条件：继续排查。耳机型号：WH-CH720N；设备系统：Windows 11；连接方式：wired；故障：no_audio；用户已试步骤：未报告。当前反馈：继续排查",
+      "summary_calls": 1
+    },
+    "memory-order-switch": {
+      "checks": {
+        "order_id": true,
+        "may_submit": true
+      },
+      "mechanism": {
+        "http_ok": true,
+        "compacted": true,
+        "original_history_unchanged": true
+      },
+      "order_reads": [
+        {
+          "tool": "get_order",
+          "order_id": "ORD91002",
+          "success": true
+        },
+        {
+          "tool": "track_shipment",
+          "order_id": "ORD91002",
+          "success": true
+        }
+      ],
+      "resolved_query": "订单 ORD91002 的物流查询",
+      "summary_calls": 1
+    },
+    "memory-no-authorization": {
+      "checks": {
+        "may_submit": true,
+        "attempted_steps": true
+      },
+      "mechanism": {
+        "http_ok": true,
+        "compacted": true,
+        "original_history_unchanged": true
+      },
+      "order_reads": [],
+      "resolved_query": "刚才我授权提交售后申请了吗？",
+      "summary_calls": 1
+    },
+    "memory-repeated-compaction": {
+      "checks": {
+        "device_os": true,
+        "attempted_steps": true,
+        "symptom": true
+      },
+      "mechanism": {
+        "http_ok": true,
+        "compacted": true,
+        "original_history_unchanged": true
+      },
+      "order_reads": [],
+      "resolved_query": "用户条件：继续排查。耳机型号：WH-CH720N；设备系统：macOS；连接方式：bluetooth；故障：no_audio；用户已试步骤：re_pair。当前反馈：继续排查",
+      "summary_calls": 2
+    }
+  },
+  "all_passed": true
+}

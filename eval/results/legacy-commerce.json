@@ -1,0 +1,330 @@
+{
+  "source_reports": {
+    "all_20261027T014645Z.json": "092e02ec49c9bd6ab370d00853bbf12a26fa7272d9d4f956cc4ecb502357ebcb"
+  },
+  "generated_at": "2026-10-27T01:34:40.440138+00:00",
+  "intent_rules": {
+    "backend": "rules",
+    "prompt_version": "intent_rules_v1",
+    "n": 100,
+    "accuracy": 0.5,
+    "per_label": {
+      "greeting": 0.4,
+      "chitchat": 0.0,
+      "faq_policy": 0.9375,
+      "order_inquiry": 0.7143,
+      "logistics": 0.7143,
+      "refund": 0.1667,
+      "return_exchange": 0.75,
+      "cancel_order": 0.3333,
+      "product_consult": 0.0,
+      "recommendation": 0.5,
+      "coupon": 0.5,
+      "complaint": 0.5,
+      "human_handoff": 0.5,
+      "out_of_scope": 0.25
+    }
+  },
+  "intent_v3": {
+    "backend": "deepseek",
+    "prompt_version": "intent_v3",
+    "overlay": true,
+    "n": 100,
+    "errors": 0,
+    "accuracy": 1.0,
+    "per_label": {
+      "greeting": 1.0,
+      "chitchat": 1.0,
+      "faq_policy": 1.0,
+      "order_inquiry": 1.0,
+      "logistics": 1.0,
+      "refund": 1.0,
+      "return_exchange": 1.0,
+      "cancel_order": 1.0,
+      "product_consult": 1.0,
+      "recommendation": 1.0,
+      "coupon": 1.0,
+      "complaint": 1.0,
+      "human_handoff": 1.0,
+      "out_of_scope": 1.0
+    },
+    "mismatches": []
+  },
+  "retrieval": {
+    "n": 65,
+    "dense_backend": "bge-small-zh-v1.5",
+    "local_embedding_configured": true,
+    "cross_encoder_configured": true,
+    "cross_encoder_available": true,
+    "cross_encoder_model": "BAAI/bge-reranker-base",
+    "note": "Rerank is local Cross-Encoder (BAAI/bge-reranker-base). Dense side is bge-small-zh-v1.5.",
+    "systems": [
+      {
+        "backend": "bm25",
+        "n": 65,
+        "precision_at_1": {
+          "mean": 0.8,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "recall_at_3": {
+          "mean": 0.9,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_1": {
+          "mean": 0.8,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_3": {
+          "mean": 0.9077,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "mrr": {
+          "mean": 0.8556,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      {
+        "backend": "bge-small-zh-v1.5",
+        "n": 65,
+        "precision_at_1": {
+          "mean": 0.8154,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "recall_at_3": {
+          "mean": 0.9462,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_1": {
+          "mean": 0.8154,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_3": {
+          "mean": 0.9538,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "mrr": {
+          "mean": 0.8821,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      {
+        "backend": "bm25+bge-small-zh-v1.5+rrf",
+        "n": 65,
+        "precision_at_1": {
+          "mean": 0.8308,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "recall_at_3": {
+          "mean": 0.9462,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_1": {
+          "mean": 0.8308,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_3": {
+          "mean": 0.9538,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "mrr": {
+          "mean": 0.8923,
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      {
+        "backend": "hybrid+cross-encoder",
+        "n": 65,
+        "precision_at_1": {
+          "mean": 0.8923,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "recall_at_3": {
+          "mean": 0.9615,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_1": {
+          "mean": 0.8923,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "hit_at_3": {
+          "mean": 0.9692,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "mrr": {
+          "mean": 0.9321,
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    ]
+  },
+  "generation": {
+    "n": 65,
+    "judge": "deepseek-faithfulness_v1",
+    "naive_no_context": {
+      "faithfulness": 0.2154,
+      "hallucination_rate": 0.7846,
+      "keyword_hit": 0.3692
+    },
+    "rag": {
+      "faithfulness": 1.0,
+      "hallucination_rate": 0.0,
+      "keyword_hit": 0.9385
+    },
+    "rag_plus_self_check": {
+      "faithfulness": 1.0,
+      "hallucination_rate": 0.0,
+      "keyword_hit": 0.9385
+    },
+    "hallucination_relative_drop": 1.0,
+    "note": "Hallucination = LLM judge supported=false. Relative drop is naive vs RAG+self-check."
+  },
+  "e2e": {
+    "n": 16,
+    "refuse_accuracy": 1.0,
+    "keyword_hit": 1.0,
+    "tool_path_hit": 1.0,
+    "latency_ms": {
+      "p50": 6295.0,
+      "p95": 23909.6,
+      "mean": 8153.9,
+      "intent_p50": 962.9,
+      "retrieval_p50": 0.0,
+      "llm_p50": 1316.1,
+      "tool_p50": 0.0
+    },
+    "cases": [
+      {
+        "id": "e01",
+        "refused": false,
+        "strategy": "direct",
+        "intent": "greeting",
+        "latency_ms": 3479.7
+      },
+      {
+        "id": "e02",
+        "refused": false,
+        "strategy": "multi",
+        "intent": "return_exchange",
+        "latency_ms": 32323.8
+      },
+      {
+        "id": "e03",
+        "refused": false,
+        "strategy": "single",
+        "intent": "faq_policy",
+        "latency_ms": 7565.0
+      },
+      {
+        "id": "e04",
+        "refused": false,
+        "strategy": "multi",
+        "intent": "faq_policy",
+        "latency_ms": 11353.7
+      },
+      {
+        "id": "e05",
+        "refused": false,
+        "strategy": "single",
+        "intent": "faq_policy",
+        "latency_ms": 8302.8
+      },
+      {
+        "id": "e06",
+        "refused": false,
+        "strategy": "agent",
+        "intent": "order_inquiry",
+        "latency_ms": 6469.3
+      },
+      {
+        "id": "e07",
+        "refused": false,
+        "strategy": "agent",
+        "intent": "order_inquiry",
+        "latency_ms": 5841.3
+      },
+      {
+        "id": "e08",
+        "refused": false,
+        "strategy": "agent",
+        "intent": "logistics",
+        "latency_ms": 6295.0
+      },
+      {
+        "id": "e09",
+        "refused": false,
+        "strategy": "multi",
+        "intent": "coupon",
+        "latency_ms": 23909.6
+      },
+      {
+        "id": "e10",
+        "refused": true,
+        "strategy": "refuse",
+        "intent": null,
+        "latency_ms": 33.2
+      },
+      {
+        "id": "e11",
+        "refused": true,
+        "strategy": "refuse",
+        "intent": "out_of_scope",
+        "latency_ms": 2268.8
+      },
+      {
+        "id": "e12",
+        "refused": true,
+        "strategy": "refuse",
+        "intent": "out_of_scope",
+        "latency_ms": 1664.8
+      },
+      {
+        "id": "e13",
+        "refused": false,
+        "strategy": "direct",
+        "intent": "human_handoff",
+        "latency_ms": 2858.6
+      },
+      {
+        "id": "e14",
+        "refused": false,
+        "strategy": "agent",
+        "intent": "product_consult",
+        "latency_ms": 5812.1
+      },
+      {
+        "id": "e15",
+        "refused": false,
+        "strategy": "agent",
+        "intent": "cancel_order",
+        "latency_ms": 3339.1
+      },
+      {
+        "id": "e16",
+        "refused": false,
+        "strategy": "single",
+        "intent": "faq_policy",
+        "latency_ms": 8946.1
+      }
+    ]
+  }
+}

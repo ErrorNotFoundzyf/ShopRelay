@@ -1,0 +1,28 @@
+# 这些内容不进入构建上下文：版本库、虚拟环境、密钥、测试/文档和本地数据都不应打进镜像。
+.git
+.gitignore
+.venv
+frontend/node_modules
+# 前端 dist 在 Docker 的 Node 阶段重新生成，不从本机复制。
+frontend/dist
+venv
+__pycache__
+*.pyc
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.env
+.env.local
+data/local
+data/*.db
+*.sqlite3
+eval/reports/*.json
+.idea
+.vscode
+.DS_Store
+# 测试和教程文档不参与运行时；README 例外保留，因为 pyproject.toml 声明了 readme。
+tests
+docs
+*.md
+!README.md
+!corpora/headphones_v1/cards/*.md

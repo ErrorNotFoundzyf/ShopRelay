@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "corpus_dir": "corpora/headphones_commerce_v1",
+  "corpus_fingerprint": "443e97b2e893779fcee50c871153bc2a58bd5127dc9019eadcd6fe9ad72d09d4",
+  "splits": {
+    "development": {
+      "file": "retrieval_development_60.jsonl",
+      "sha256": "2b563701c27d2393fc27852ac20f555d8bcf8e39df3eab17fc143581cbfb29a3",
+      "annotation_status": "assistant_source_checked_development_not_independent_review",
+      "fact_annotations_required": true,
+      "expected_count": 60
+    },
+    "holdout": null
+  },
+  "dataset_id": "headphones_commerce_retrieval60_v1",
+  "base_dataset": {
+    "file": "retrieval.jsonl",
+    "sha256": "1b5b86029fdd9435673927e6783897313d5a5fa512f7a753157f2f696f62c2b7"
+  },
+  "description": "36 preserved inputs with audited passage facts plus 24 development questions; not independent holdout",
+  "candidate_k": 8,
+  "final_document_k": 3,
+  "final_passage_k": 5
+}

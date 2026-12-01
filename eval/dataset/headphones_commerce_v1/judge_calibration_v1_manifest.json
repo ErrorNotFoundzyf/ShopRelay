@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "dataset_id": "headphones_judge_calibration_v1",
+  "file": "judge_calibration_v1.jsonl",
+  "sha256": "399cf8c36d24cea0c9dd5d4576aa1e150f9a1d8996fe14339d3dcc817277f3d6",
+  "corpus_fingerprint": "443e97b2e893779fcee50c871153bc2a58bd5127dc9019eadcd6fe9ad72d09d4",
+  "policy": {
+    "case_count": 20,
+    "positive_count": 10,
+    "negative_count": 10,
+    "min_correct_passed": 9,
+    "known_wrong_passed_max": 0,
+    "all_known_wrong_must_be_explicitly_failed": true,
+    "quote_or_provider_errors_allowed": 0
+  },
+  "policy_note": "Frozen before inference. If gate fails, do not run or publish model-scored business evaluation; retain all calibration failures. One pass does not establish independent human accuracy.",
+  "origin": "assistant_authored_source_anchored_minimal_error_controls_not_independent",
+  "label_visibility": "expected_verdict, theme and planted_error are never included in judge payload",
+  "business_registry": "e2e_reviewed20_v1_manifest.json",
+  "business_registry_sha256": "76924a7009155d8551a009fe17a27d658e7407c12158d9d0032081259d84cce3"
+}

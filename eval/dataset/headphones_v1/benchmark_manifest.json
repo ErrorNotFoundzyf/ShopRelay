@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "corpus_dir": "corpora/headphones_v1",
+  "corpus_fingerprint": "7c66de92fca812c9b8e014d7dcfe9e6ae58ec6568ce771747a9616a50c41cbe0",
+  "splits": {
+    "development": {
+      "file": "retrieval.jsonl",
+      "sha256": "2bcfa13d1108a095c56cfe012008a8242d529a7bb711bfaa777407bc3362e690",
+      "annotation_status": "existing_development_labels_not_independent_review"
+    },
+    "holdout": null
+  }
+}

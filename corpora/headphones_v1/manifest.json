@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "corpus_id": "headphones_v1",
+  "version": "2026-11-01.v1",
+  "content_kind": "project_fact_summary",
+  "sources": [
+    {
+      "id": "S02",
+      "title": "没有声音",
+      "section": "没有声音",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777269.html",
+      "checked_on": "2026-11-01"
+    },
+    {
+      "id": "S03",
+      "title": "经常出现跳音",
+      "section": "经常出现跳音",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777264.html",
+      "checked_on": "2026-11-01"
+    },
+    {
+      "id": "S06",
+      "title": "配对和连接电脑（Windows 11）",
+      "section": "配对和连接电脑（Windows 11）",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000951726.html",
+      "checked_on": "2026-11-01"
+    },
+    {
+      "id": "S07",
+      "title": "配对和连接电脑（Mac）",
+      "section": "配对和连接电脑（Mac）",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000779000.html",
+      "checked_on": "2026-11-01"
+    },
+    {
+      "id": "S08",
+      "title": "无法进行配对",
+      "section": "无法进行配对",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777262.html",
+      "checked_on": "2026-11-01"
+    },
+    {
+      "id": "S09",
+      "title": "通话期间的声音和麦克风问题",
+      "section": "通话期间的声音和麦克风问题",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777304.html",
+      "checked_on": "2026-11-01"
+    },
+    {
+      "id": "S10",
+      "title": "重置耳机",
+      "section": "重置耳机",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000783374.html",
+      "checked_on": "2026-11-01"
+    },
+    {
+      "id": "S11",
+      "title": "初始化耳机以恢复出厂设置",
+      "section": "初始化耳机以恢复出厂设置",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000783375.html",
+      "checked_on": "2026-11-01"
+    }
+  ],
+  "documents": [
+    {
+      "id": "wh_ch720n_no_audio_output",
+      "file": "cards/no_audio_output.md",
+      "title": "电脑蓝牙无声：核对输出目标",
+      "source_id": "S02",
+      "sha256": "8aedcc5974daaee51a17358964cecd8fd413c60433324cb95275aeac32142dac",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "Windows 10",
+        "Windows 11",
+        "macOS"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "no_audio"
+      ],
+      "step_code": "select_audio_output"
+    },
+    {
+      "id": "wh_ch720n_no_audio_volume",
+      "file": "cards/no_audio_volume.md",
+      "title": "无声：检查播放与音量",
+      "source_id": "S02",
+      "sha256": "d6c174b74901b96d9a61c5d40c7fd2214076b7a2233980c9b6a3cb453276ecc3",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "no_audio"
+      ],
+      "step_code": "adjust_volume"
+    },
+    {
+      "id": "wh_ch720n_no_audio_repair",
+      "file": "cards/no_audio_repair.md",
+      "title": "无声：重新配对",
+      "source_id": "S02",
+      "sha256": "6b9fbabc790b75c996299d6b547ce051e9329c02daa2a6411da6b618670b1d57",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "no_audio"
+      ],
+      "step_code": "re_pair"
+    },
+    {
+      "id": "wh_ch720n_no_audio_cable",
+      "file": "cards/no_audio_cable.md",
+      "title": "有线无声：检查连接",
+      "source_id": "S02",
+      "sha256": "835947e1d243307471478f7a34a3739e4a70da69dc1ea28da5a6718e1d2c7e2f",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "wired"
+      ],
+      "symptom": [
+        "no_audio"
+      ],
+      "step_code": "check_cable"
+    },
+    {
+      "id": "wh_ch720n_pairing_mode",
+      "file": "cards/pairing_mode.md",
+      "title": "配对失败：确认配对模式",
+      "source_id": "S08",
+      "sha256": "a6197b3f030eaa6078f900c29814a6f81c83b64152bc0fd02e43cecad4c0cb2b",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "pairing"
+      ],
+      "step_code": "re_pair"
+    },
+    {
+      "id": "wh_ch720n_pairing_restart",
+      "file": "cards/pairing_restart.md",
+      "title": "配对失败：重启连接设备",
+      "source_id": "S08",
+      "sha256": "f234ca644c468e8ad614e7c87a0fea4859f00c08b10ee99d3ae8324499a12e7d",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "pairing"
+      ],
+      "step_code": "restart_device"
+    },
+    {
+      "id": "wh_ch720n_pairing_windows11",
+      "file": "cards/pairing_windows11.md",
+      "title": "Windows 11：蓝牙添加耳机",
+      "source_id": "S06",
+      "sha256": "a2df2f9d971413aa408c7adcfedd656a0cfe7aa2d5c351b17ccd46d1c82e3afa",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "Windows 11"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "pairing"
+      ],
+      "step_code": "re_pair"
+    },
+    {
+      "id": "wh_ch720n_pairing_mac",
+      "file": "cards/pairing_mac.md",
+      "title": "Mac：蓝牙配对",
+      "source_id": "S07",
+      "sha256": "ea74b086ca6e58da0e45138852e53a7f8750c6272768dea608f054447e573a46",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "macOS"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "pairing"
+      ],
+      "step_code": "re_pair"
+    },
+    {
+      "id": "wh_ch720n_microphone_device",
+      "file": "cards/microphone_device.md",
+      "title": "会议麦克风：选择通话设备",
+      "source_id": "S09",
+      "sha256": "5aebca83a81e8fecb640d2736dc67730efebd537807dac86fb11ea95ba08923f",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "Windows 10",
+        "Windows 11",
+        "macOS"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "microphone"
+      ],
+      "step_code": "select_call_device"
+    },
+    {
+      "id": "wh_ch720n_intermittent_environment",
+      "file": "cards/intermittent_environment.md",
+      "title": "跳音：核对周围干扰",
+      "source_id": "S03",
+      "sha256": "70f8cf988097aa3cb0f35514191e8726690bf829c7a32729556954d18ac38b6a",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "intermittent_audio"
+      ],
+      "step_code": "reduce_interference"
+    },
+    {
+      "id": "wh_ch720n_intermittent_connection",
+      "file": "cards/intermittent_connection.md",
+      "title": "跳音：稳定连接优先",
+      "source_id": "S03",
+      "sha256": "043051f80d44482541c02b958069d4cc6a9182afdd17c0178b5483cd0dba6bb0",
+      "product_model": "WH-CH720N",
+      "document_type": "troubleshooting_step",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "bluetooth"
+      ],
+      "symptom": [
+        "intermittent_audio"
+      ],
+      "step_code": "prioritize_connection"
+    },
+    {
+      "id": "wh_ch720n_reset_info",
+      "file": "cards/reset_info.md",
+      "title": "重置与配对记录",
+      "source_id": "S10",
+      "sha256": "2f9f47c2d64ee61ba7ace3efb1ca15477a25c9d668c7e792e7b4eaaf7f67df52",
+      "product_model": "WH-CH720N",
+      "document_type": "reference",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    },
+    {
+      "id": "wh_ch720n_initialize_info",
+      "file": "cards/initialize_info.md",
+      "title": "初始化的影响",
+      "source_id": "S11",
+      "sha256": "5ed563e5426b862869b34500d47c07b7fecb2a5a53c2a00e01455621191300ea",
+      "product_model": "WH-CH720N",
+      "document_type": "reference",
+      "review_status": "verified",
+      "device_os": [
+        "*"
+      ],
+      "connection_type": [
+        "*"
+      ],
+      "symptom": [
+        "*"
+      ],
+      "step_code": ""
+    }
+  ]
+}

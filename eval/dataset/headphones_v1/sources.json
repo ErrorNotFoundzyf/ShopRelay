@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "product_model": "Sony WH-CH720N",
+  "checked_on": "2026-11-01",
+  "content_status": "reference_register_with_separate_project_fact_cards",
+  "redistribution_status": "not_assumed_permitted",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "帮助指南首页",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/index.html",
+      "review": "read"
+    },
+    {
+      "id": "S02",
+      "title": "没有声音",
+      "section": "没有声音",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777269.html",
+      "checked_on": "2026-11-01",
+      "review": "read_fact_cards_checked"
+    },
+    {
+      "id": "S03",
+      "title": "经常出现跳音",
+      "section": "经常出现跳音",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777264.html",
+      "checked_on": "2026-11-01",
+      "review": "read_fact_cards_checked"
+    },
+    {
+      "id": "S04",
+      "title": "帮助指南 PDF",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/print.pdf",
+      "review": "link_registered_not_downloaded"
+    },
+    {
+      "id": "S05",
+      "title": "固件升级公告",
+      "url": "https://service.sony.com.cn/download/firm/00003032.html",
+      "review": "read"
+    },
+    {
+      "id": "S06",
+      "title": "配对和连接电脑（Windows 11）",
+      "section": "配对和连接电脑（Windows 11）",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000951726.html",
+      "checked_on": "2026-11-01",
+      "review": "read_fact_cards_checked"
+    },
+    {
+      "id": "S07",
+      "title": "配对和连接电脑（Mac）",
+      "section": "配对和连接电脑（Mac）",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000779000.html",
+      "checked_on": "2026-11-01",
+      "review": "read_fact_cards_checked"
+    },
+    {
+      "id": "S08",
+      "title": "无法进行配对",
+      "section": "无法进行配对",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777262.html",
+      "checked_on": "2026-11-01",
+      "review": "read_fact_cards_checked"
+    },
+    {
+      "id": "S09",
+      "title": "通话期间的声音和麦克风问题",
+      "section": "通话期间的声音和麦克风问题",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000777304.html",
+      "checked_on": "2026-11-01",
+      "review": "read_fact_cards_checked"
+    },
+    {
+      "id": "S10",
+      "title": "重置耳机",
+      "section": "重置耳机",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000783374.html",
+      "checked_on": "2026-11-01",
+      "review": "read_fact_cards_checked"
+    },
+    {
+      "id": "S11",
+      "title": "初始化耳机以恢复出厂设置",
+      "section": "初始化耳机以恢复出厂设置",
+      "url": "https://helpguide.sony.net/mdr/2966/v1/zh-cn/contents/TP1000783375.html",
+      "checked_on": "2026-11-01",
+      "review": "read_fact_cards_checked"
+    }
+  ]
+}

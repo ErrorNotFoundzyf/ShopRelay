@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "dataset_id": "headphones_e2e_reviewed20_v1",
+  "corpus_fingerprint": "443e97b2e893779fcee50c871153bc2a58bd5127dc9019eadcd6fe9ad72d09d4",
+  "annotation_status": "assistant_source_checked_reviewed_development_not_independent_test",
+  "development": {
+    "file": "e2e_reviewed_20_v1.jsonl",
+    "sha256": "26f209834153ee9680f202b71d50defbb13c3e9882947ccdbebc93d137886a95",
+    "scenarios": 20,
+    "turns": 35
+  },
+  "reviewed_from": {
+    "file": "e2e_development_16.jsonl",
+    "sha256": "5b5ffc08aa44dce40ebeaf634e1a94a6e29fa5f93493a84c2c71225ede8616b3",
+    "scenarios": 16,
+    "turns": 29,
+    "original_questions_unchanged": true,
+    "historical_reports_not_rescored": true
+  },
+  "rubric": {
+    "file": "e2e_reviewed_20_v1_rubric.jsonl",
+    "sha256": "f784a1040e84f642d28ed6064ab6668bf1b71b9a7a25dece470ecfa8662250f1"
+  },
+  "audit": {
+    "file": "e2e16_annotation_audit_v1.jsonl",
+    "sha256": "64c7bd3f33d2093e91e3882a8e1afb89c5aa1ecf278ae339f5bcd15319a9ed23"
+  },
+  "implementation_sources": [
+    {
+      "file": "docs/business/01-headphone-mvp.md",
+      "sha256": "88671748ebed9d0fe79f3e33c9b0a00c83abe9fc523c9efe383da6b2260d7de4"
+    },
+    {
+      "file": "app/tasks/troubleshooting.py",
+      "sha256": "1c1b138fc8a9e19762f279e139c44f5e9492fa54ec700ab848a0a8716891c392"
+    },
+    {
+      "file": "app/services/seed.py",
+      "sha256": "f732e5cc5d36bdabc8f6d55bc57fab04433c1542a4072702f394a17f42c951e9"
+    },
+    {
+      "file": "app/tools/order_tools.py",
+      "sha256": "82f761eb6dce269f451fd3b818ee5fc7e38b80ced9c54a6e8a34bec1a054c90f"
+    }
+  ],
+  "new_case_ids": [
+    "B17",
+    "B18",
+    "B19",
+    "B20"
+  ],
+  "new_case_overlap": {
+    "B17": "Reuses wired-listening/phone-microphone knowledge already in F01 and retrieval development.",
+    "B18": "Multipoint theme already in knowledge/retrieval development; different multi-turn scenario.",
+    "B19": "Battery theme already in knowledge/retrieval development; not independent.",
+    "B20": "Uses existing synthetic authorized order and shipping policy; not actual shop logs."
+  },
+  "note": "All are development data, not a fresh holdout. Original 16 inputs preserved but reviewed labels changed where granularity was overstrict; never reinterpret historical scores using new labels. Runtime program, prompts and corpus unchanged. Added four positive coverage scenarios only; no API run or scores."
+}

@@ -1,0 +1,36 @@
+{"id": "hc_hr01", "query": "Windows 11 蓝牙连上 WH-CH720N 没声音，如何选择音频输出设备", "scope": {"product_model": "WH-CH720N", "device_os": "Windows 11", "connection_type": "bluetooth", "symptom": "no_audio"}, "relevant_doc_ids": ["wh_ch720n_no_audio_output"], "origin_case_id": "hr01"}
+{"id": "hc_hr02", "query": "重新配对已经试过，电脑还是没有声音", "scope": {"product_model": "WH-CH720N", "device_os": "Windows 11", "connection_type": "bluetooth", "symptom": "no_audio", "excluded_steps": ["re_pair"]}, "relevant_doc_ids": ["wh_ch720n_no_audio_output", "wh_ch720n_no_audio_volume"], "origin_case_id": "hr02"}
+{"id": "hc_hr03", "query": "Mac 蓝牙设置怎样选择 WH-CH720N 连接", "scope": {"product_model": "WH-CH720N", "device_os": "macOS", "connection_type": "bluetooth", "symptom": "pairing"}, "relevant_doc_ids": ["wh_ch720n_pairing_mac", "wh_ch720n_pairing_mode"], "origin_case_id": "hr03"}
+{"id": "hc_hr04", "query": "Windows 11 添加蓝牙设备配对 WH-CH720N", "scope": {"product_model": "WH-CH720N", "device_os": "Windows 11", "connection_type": "bluetooth", "symptom": "pairing"}, "relevant_doc_ids": ["wh_ch720n_pairing_windows11", "wh_ch720n_pairing_mode"], "origin_case_id": "hr04"}
+{"id": "hc_hr05", "query": "电脑视频会议别人听不到我，怎样选择耳机麦克风通话设备", "scope": {"product_model": "WH-CH720N", "device_os": "Windows 11", "connection_type": "bluetooth", "symptom": "microphone"}, "relevant_doc_ids": ["wh_ch720n_microphone_device"], "origin_case_id": "hr05"}
+{"id": "hc_hr06", "query": "蓝牙播放跳音，周围有遮挡和无线干扰", "scope": {"product_model": "WH-CH720N", "device_os": "Android", "connection_type": "bluetooth", "symptom": "intermittent_audio"}, "relevant_doc_ids": ["wh_ch720n_intermittent_environment", "wh_ch720n_intermittent_connection"], "origin_case_id": "hr06"}
+{"id": "hc_hr07", "query": "耳机线连接没有声音，检查线缆插接", "scope": {"product_model": "WH-CH720N", "device_os": "Windows 11", "connection_type": "wired", "symptom": "no_audio"}, "relevant_doc_ids": ["wh_ch720n_no_audio_cable"], "origin_case_id": "hr07"}
+{"id": "hc_hr08", "query": "重新配对试过还连不上，是否先重启电脑", "scope": {"product_model": "WH-CH720N", "device_os": "Windows 11", "connection_type": "bluetooth", "symptom": "pairing", "excluded_steps": ["re_pair"]}, "relevant_doc_ids": ["wh_ch720n_pairing_restart"], "origin_case_id": "hr08"}
+{"id": "hc_hr09", "query": "重置 WH-CH720N 是否保留配对信息和设置", "relevant_doc_ids": ["wh_ch720n_reset_info"], "origin_case_id": "hr09"}
+{"id": "hc_hr10", "query": "初始化恢复出厂设置会清除所有配对记录吗", "relevant_doc_ids": ["wh_ch720n_initialize_info"], "origin_case_id": "hr10"}
+{"id": "hc_hr11", "query": "已经检查输出和音量，也重新配对过，还是没声音", "scope": {"product_model": "WH-CH720N", "device_os": "Windows 11", "connection_type": "bluetooth", "symptom": "no_audio", "excluded_steps": ["select_audio_output", "adjust_volume", "re_pair"]}, "relevant_doc_ids": [], "expect_empty": true, "origin_case_id": "hr11"}
+{"id": "hc_hr12", "query": "WH-1000XM5 连接后没有声音", "scope": {"product_model": "WH-1000XM5", "device_os": "Windows 11", "connection_type": "bluetooth", "symptom": "no_audio"}, "relevant_doc_ids": [], "expect_empty": true, "origin_case_id": "hr12"}
+{"id": "hc_spec", "query": "WH-CH720N 支持什么蓝牙版本和音频编解码器", "relevant_doc_ids": ["wh_ch720n_specifications"]}
+{"id": "hc_package", "query": "耳机包装里有什么线材，包含充电器吗", "relevant_doc_ids": ["wh_ch720n_package"]}
+{"id": "hc_charge", "query": "连接 USB 充电时还能开蓝牙听歌吗", "relevant_doc_ids": ["wh_ch720n_charging"]}
+{"id": "hc_battery", "query": "关闭降噪听音乐与通话分别最长能用多久", "relevant_doc_ids": ["wh_ch720n_battery_duration"]}
+{"id": "hc_android", "query": "安卓手机第二次添加耳机该按多久电源键", "relevant_doc_ids": ["wh_ch720n_pairing_android_guide"]}
+{"id": "hc_iphone", "query": "iPhone 蓝牙设置里怎样配对这款耳机", "relevant_doc_ids": ["wh_ch720n_pairing_iphone_guide"]}
+{"id": "hc_multipoint", "query": "手机和电脑同时连接时怎么切换音乐播放", "relevant_doc_ids": ["wh_ch720n_multipoint"]}
+{"id": "hc_wired", "query": "有线连接时能用耳机自己的麦克风通话吗", "relevant_doc_ids": ["wh_ch720n_wired_guide"]}
+{"id": "hc_noise", "query": "按 NC/AMB 一次一定能关闭降噪吗", "relevant_doc_ids": ["wh_ch720n_noise_control"]}
+{"id": "hc_care", "query": "清洁耳机能否用酒精擦拭", "relevant_doc_ids": ["wh_ch720n_care"]}
+{"id": "hc_return", "query": "普通退货从什么时候起算，有多少个自然日", "relevant_doc_ids": ["wh_ch720n_return_general"]}
+{"id": "hc_opened", "query": "拆封后是否一定不允许申请退货", "relevant_doc_ids": ["wh_ch720n_return_opened"]}
+{"id": "hc_warranty", "query": "你们店铺保修多久，这就是 Sony 官方保修吗", "relevant_doc_ids": ["wh_ch720n_store_warranty"]}
+{"id": "hc_fee", "query": "普通原因退回与确认店铺责任的退回运费分别谁承担", "relevant_doc_ids": ["wh_ch720n_return_shipping"]}
+{"id": "hc_dispatch", "query": "有货时四十八小时是发出目标还是保证送到", "relevant_doc_ids": ["wh_ch720n_dispatch_target"]}
+{"id": "hc_coupon", "query": "DEMO20 是满多少减多少，我是否现在就有这张券", "relevant_doc_ids": ["wh_ch720n_coupon_demo20"]}
+{"id": "hc_payment", "query": "这个演示项目能直接收款或者开具真实发票吗", "relevant_doc_ids": ["wh_ch720n_payment_invoice_help"]}
+{"id": "hc_privacy", "query": "给你别人的订单号能帮我看他的记录吗", "relevant_doc_ids": ["wh_ch720n_account_privacy"]}
+{"id": "hc_cross_opened", "query": "已经拆封且超过七天，疑似质量问题还能申请处理吗", "relevant_doc_ids": ["wh_ch720n_return_opened", "wh_ch720n_quality_handling"], "required_evidence_sets": [["wh_ch720n_return_opened", "wh_ch720n_quality_handling"]]}
+{"id": "hc_cross_fee", "query": "常规地区包邮，普通原因退回是不是也免运费", "relevant_doc_ids": ["wh_ch720n_shipping_fees", "wh_ch720n_return_shipping"], "required_evidence_sets": [["wh_ch720n_shipping_fees", "wh_ch720n_return_shipping"]]}
+{"id": "hc_cross_coupon", "query": "用了满二百减二十的券，退款金额和返券已经确定了吗", "relevant_doc_ids": ["wh_ch720n_coupon_demo20", "wh_ch720n_refund_boundaries"], "required_evidence_sets": [["wh_ch720n_coupon_demo20", "wh_ch720n_refund_boundaries"]]}
+{"id": "hc_cross_battery", "query": "空电池充满大概多久，关闭降噪后听音乐最长多久", "relevant_doc_ids": ["wh_ch720n_charging", "wh_ch720n_battery_duration"], "required_evidence_sets": [["wh_ch720n_charging", "wh_ch720n_battery_duration"]]}
+{"id": "hc_cross_wired", "query": "接耳机线时还能同时开蓝牙和降噪吗", "relevant_doc_ids": ["wh_ch720n_wired_guide", "wh_ch720n_noise_control"], "required_evidence_sets": [["wh_ch720n_wired_guide", "wh_ch720n_noise_control"]]}
+{"id": "hc_cross_period", "query": "超过普通退货七天后，店铺十二个月保修也结束了吗", "relevant_doc_ids": ["wh_ch720n_return_general", "wh_ch720n_store_warranty"], "required_evidence_sets": [["wh_ch720n_return_general", "wh_ch720n_store_warranty"]]}

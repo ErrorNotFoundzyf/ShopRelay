@@ -1,0 +1,12 @@
+{"id":"hr01","query":"Windows 11 蓝牙连上 WH-CH720N 没声音，如何选择音频输出设备","scope":{"product_model":"WH-CH720N","device_os":"Windows 11","connection_type":"bluetooth","symptom":"no_audio"},"relevant_doc_ids":["wh_ch720n_no_audio_output"]}
+{"id":"hr02","query":"重新配对已经试过，电脑还是没有声音","scope":{"product_model":"WH-CH720N","device_os":"Windows 11","connection_type":"bluetooth","symptom":"no_audio","excluded_steps":["re_pair"]},"relevant_doc_ids":["wh_ch720n_no_audio_output","wh_ch720n_no_audio_volume"]}
+{"id":"hr03","query":"Mac 蓝牙设置怎样选择 WH-CH720N 连接","scope":{"product_model":"WH-CH720N","device_os":"macOS","connection_type":"bluetooth","symptom":"pairing"},"relevant_doc_ids":["wh_ch720n_pairing_mac","wh_ch720n_pairing_mode"]}
+{"id":"hr04","query":"Windows 11 添加蓝牙设备配对 WH-CH720N","scope":{"product_model":"WH-CH720N","device_os":"Windows 11","connection_type":"bluetooth","symptom":"pairing"},"relevant_doc_ids":["wh_ch720n_pairing_windows11","wh_ch720n_pairing_mode"]}
+{"id":"hr05","query":"电脑视频会议别人听不到我，怎样选择耳机麦克风通话设备","scope":{"product_model":"WH-CH720N","device_os":"Windows 11","connection_type":"bluetooth","symptom":"microphone"},"relevant_doc_ids":["wh_ch720n_microphone_device"]}
+{"id":"hr06","query":"蓝牙播放跳音，周围有遮挡和无线干扰","scope":{"product_model":"WH-CH720N","device_os":"Android","connection_type":"bluetooth","symptom":"intermittent_audio"},"relevant_doc_ids":["wh_ch720n_intermittent_environment","wh_ch720n_intermittent_connection"]}
+{"id":"hr07","query":"耳机线连接没有声音，检查线缆插接","scope":{"product_model":"WH-CH720N","device_os":"Windows 11","connection_type":"wired","symptom":"no_audio"},"relevant_doc_ids":["wh_ch720n_no_audio_cable"]}
+{"id":"hr08","query":"重新配对试过还连不上，是否先重启电脑","scope":{"product_model":"WH-CH720N","device_os":"Windows 11","connection_type":"bluetooth","symptom":"pairing","excluded_steps":["re_pair"]},"relevant_doc_ids":["wh_ch720n_pairing_restart"]}
+{"id":"hr09","query":"重置 WH-CH720N 是否保留配对信息和设置","relevant_doc_ids":["wh_ch720n_reset_info"]}
+{"id":"hr10","query":"初始化恢复出厂设置会清除所有配对记录吗","relevant_doc_ids":["wh_ch720n_initialize_info"]}
+{"id":"hr11","query":"已经检查输出和音量，也重新配对过，还是没声音","scope":{"product_model":"WH-CH720N","device_os":"Windows 11","connection_type":"bluetooth","symptom":"no_audio","excluded_steps":["select_audio_output","adjust_volume","re_pair"]},"relevant_doc_ids":[],"expect_empty":true}
+{"id":"hr12","query":"WH-1000XM5 连接后没有声音","scope":{"product_model":"WH-1000XM5","device_os":"Windows 11","connection_type":"bluetooth","symptom":"no_audio"},"relevant_doc_ids":[],"expect_empty":true}
