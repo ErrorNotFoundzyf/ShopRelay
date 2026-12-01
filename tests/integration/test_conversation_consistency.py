@@ -290,7 +290,8 @@ def _claim_worker(url, barrier, output):
             async with factory() as db:
                 row = await db.get(SessionRow, "s")
                 revision = row.version
-                barrier.wait(timeout=15)
+                # Both processes must finish importing the test module before racing.
+                barrier.wait(timeout=60)
                 try:
                     await SessionRepository(db).commit_turn("s", "alice", expected_version=revision)
                     await SessionRepository(db).append_message("s", "user", "winner")
@@ -333,8 +334,8 @@ def test_two_processes_cannot_commit_the_same_conversation_revision(tmp_path):
         for worker in workers:
             worker.start()
         for worker in workers:
-            worker.join(timeout=25)
-            assert worker.exitcode == 0
+            worker.join(timeout=90)
+            assert worker.exitcode == 0, f"{worker.name} did not complete successfully"
         assert sorted([output.get(timeout=5), output.get(timeout=5)]) == ["committed", "conflict"]
     finally:
         for worker in workers:
